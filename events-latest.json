@@ -1,10 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-28T03:30:06+00:00",
+ "generated_at": "2026-11-29T03:38:35+00:00",
  "source": "https://www.riverhousebarn.co.uk/browse",
- "complete": true,
+ "complete": false,
  "pages_read": 9,
  "event_count": 98,
+ "note": "Partial scrape: price request for event 178615 failed: The read operation timed out; price request for event 153118 failed: <urlopen error _ssl.c:1012: The handshake operation timed out>",
  "events": [
   {
    "id": 162802,
@@ -3283,19 +3284,10 @@
    "schedule_id": null,
    "schedule_name": null,
    "booking_url": "https://www.riverhousebarn.co.uk/events/153118",
-   "price_min": 18.0,
-   "price_max": 18.0,
+   "price_min": null,
+   "price_max": null,
    "is_free": false,
-   "tickets": [
-    {
-     "name": "Standard",
-     "price": 18.0
-    },
-    {
-     "name": "Disabled",
-     "price": 18.0
-    }
-   ],
+   "tickets": null,
    "image": "https://assets.nuwebgroup.com/public/media/production/4408321/conversions/9gM0Tsnp20JCAyIi-thumb.jpg",
    "description_text": "Off the back of a total sell-out tour in 2024, Andrew Ryan is back with a brand-new show. Everyone’s favourite Cork in the North returns in good faith and in an honest capacity with what promises to be his biggest and most hilarious show to date.\nOn the face of it Andrew is utterly delighted with himself these days; he’s happy, confident, can drive a golf ball 300 yards and is excited for the future as a newlywed. Barely touch that surface and the reality is he cannot get out of his own way and continues to make utterly bewildering decisions with hilarious consequences. Join him for his new show with tales of pet ownership, constant inability to read a room, and his unrelenting frustration and annoyance with the world around him. Everything is fine, until it’s not!\nHost of the Q Radio Breakfast Show and Star of The Two Jonnies Late Night Lock In (RTE), The Blame Game (BBC), Comedy Central Live, along with hit appearances on some of the biggest comedy podcasts in the UK and Ireland. He is a frequent viral hit with over 50 million views amassed across social media.\n“Charming, Hilarious with some really powerful thinking underneath” - The Metro\n“Well paced, well written, delivers plenty of laughs” - The Mirror\n“Ferociously intelligent, Ryan is a great writer. Charming, hilarious and accessible with some really powerful thinking underneath it all.” - The Skinny"
   },

@@ -1,15 +1,37 @@
 {
- "generated_at": "2026-11-28T03:30:06+00:00",
+ "generated_at": "2026-11-29T03:38:35+00:00",
  "compared_with": "previous events-latest.json",
- "complete": true,
- "new": [
+ "complete": false,
+ "new": [],
+ "changed": [
   {
-   "id": 185742,
-   "name": "Jazz & Beer - Sarah Spencer's Transatlantic Band",
-   "start_datetime": "2027-01-24 12:15:00",
-   "change": "new"
+   "id": 153118,
+   "name": "Andrew Ryan: Honest Capacity",
+   "start_datetime": "2027-04-03 19:30:00",
+   "changes": {
+    "price_min": {
+     "from": 18.0,
+     "to": null
+    },
+    "price_max": {
+     "from": 18.0,
+     "to": null
+    },
+    "tickets": {
+     "from": [
+      {
+       "name": "Standard",
+       "price": 18.0
+      },
+      {
+       "name": "Disabled",
+       "price": 18.0
+      }
+     ],
+     "to": null
+    }
+   }
   }
  ],
- "changed": [],
  "removed": []
 }
