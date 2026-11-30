@@ -1,65 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T03:38:35+00:00",
+ "generated_at": "2026-11-30T03:38:33+00:00",
  "source": "https://www.riverhousebarn.co.uk/browse",
- "complete": false,
+ "complete": true,
  "pages_read": 9,
- "event_count": 98,
- "note": "Partial scrape: price request for event 178615 failed: The read operation timed out; price request for event 153118 failed: <urlopen error _ssl.c:1012: The handshake operation timed out>",
+ "event_count": 97,
  "events": [
-  {
-   "id": 162802,
-   "name": "GreenMatthews: Midwinter Revels",
-   "url": "https://www.riverhousebarn.co.uk/events/162802",
-   "start_datetime": "2026-11-29 14:00:00",
-   "end_datetime": "2026-11-29 16:00:00",
-   "start_date": "Sunday November 29, 2026",
-   "start_time": "2:00 PM",
-   "timezone": "Europe/London",
-   "description": "<p>Following on from&nbsp;<a href=\"https://www.greenmatthews.co.uk/shows/achristmascarol/\" rel=\"noopener noreferrer nofollow\" class=\"a\">A Christmas Carol: In Concert</a>&nbsp;and&nbsp;<a href=\"https://www.greenmatthews.co.uk/shows/abriefhistoryofchristmas/\" rel=\"noopener noreferrer nofollow\" class=\"a\">A Brief History of Christmas</a>,&nbsp;<a href=\"https://www.greenmatthews.co.uk/\" rel=\"noopener noreferrer nofollow\" class=\"a\">GreenMatthews</a>&nbsp;present their new festive show. </p><p>Spanning several centuries,&nbsp;<strong>GreenMatthews&rsquo;</strong>&nbsp;<strong>Midwinter Revels</strong>&nbsp;is a celebration of Yuletide Past guaranteed to warm the cockles of the most Scrooge-like heart. Featuring Christmas carols, winter folk songs, toe-tapping tunes and a plethora of weird and wonderful instruments, the show is brought to life with GreenMatthews&rsquo; trademark wit and humour.  </p><p></p><p><strong>&nbsp;</strong>2x 50 minutes with 20-minute interval</p><p><em>&ldquo;You guys are awesome!&rdquo;&nbsp;</em><strong><em>Bill Barclay, Director of Music at&nbsp;</em></strong><a href=\"https://www.shakespearesglobe.com/\" rel=\"noopener noreferrer nofollow\" class=\"a\"><strong><em>Shakespeare&rsquo;s Globe</em></strong></a></p>",
-   "tags": [
-    "Classical",
-    "Folk",
-    "Music"
-   ],
-   "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/4866428/conversions/B7kshAbsuKVkRkfx-thumb.jpg"
-   },
-   "venue": {
-    "id": 13134,
-    "name": "Riverhouse Barn",
-    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
-    "postcode": "KT12 2PF",
-    "latitude": "51.39014400",
-    "longitude": "-0.42155900"
-   },
-   "status": "Published",
-   "is_on_sale": true,
-   "is_out_of_stock": false,
-   "is_cancelled": false,
-   "schedule_id": null,
-   "schedule_name": null,
-   "booking_url": "https://www.riverhousebarn.co.uk/events/162802",
-   "price_min": 12.5,
-   "price_max": 18.0,
-   "is_free": false,
-   "tickets": [
-    {
-     "name": "Standard",
-     "price": 18.0
-    },
-    {
-     "name": "Disabled",
-     "price": 18.0
-    },
-    {
-     "name": "Under 25s",
-     "price": 12.5
-    }
-   ],
-   "image": "https://assets.nuwebgroup.com/public/media/production/4866428/conversions/B7kshAbsuKVkRkfx-thumb.jpg",
-   "description_text": "Following on from A Christmas Carol: In Concert and A Brief History of Christmas , GreenMatthews present their new festive show.\nSpanning several centuries, GreenMatthews’ Midwinter Revels is a celebration of Yuletide Past guaranteed to warm the cockles of the most Scrooge-like heart. Featuring Christmas carols, winter folk songs, toe-tapping tunes and a plethora of weird and wonderful instruments, the show is brought to life with GreenMatthews’ trademark wit and humour.\n2x 50 minutes with 20-minute interval\n“You guys are awesome!” Bill Barclay, Director of Music at Shakespeare’s Globe"
-  },
   {
    "id": 178408,
    "name": "Introduction to Jewellery Making (Monday or Friday)",
@@ -3284,10 +3230,19 @@
    "schedule_id": null,
    "schedule_name": null,
    "booking_url": "https://www.riverhousebarn.co.uk/events/153118",
-   "price_min": null,
-   "price_max": null,
+   "price_min": 18.0,
+   "price_max": 18.0,
    "is_free": false,
-   "tickets": null,
+   "tickets": [
+    {
+     "name": "Standard",
+     "price": 18.0
+    },
+    {
+     "name": "Disabled",
+     "price": 18.0
+    }
+   ],
    "image": "https://assets.nuwebgroup.com/public/media/production/4408321/conversions/9gM0Tsnp20JCAyIi-thumb.jpg",
    "description_text": "Off the back of a total sell-out tour in 2024, Andrew Ryan is back with a brand-new show. Everyone’s favourite Cork in the North returns in good faith and in an honest capacity with what promises to be his biggest and most hilarious show to date.\nOn the face of it Andrew is utterly delighted with himself these days; he’s happy, confident, can drive a golf ball 300 yards and is excited for the future as a newlywed. Barely touch that surface and the reality is he cannot get out of his own way and continues to make utterly bewildering decisions with hilarious consequences. Join him for his new show with tales of pet ownership, constant inability to read a room, and his unrelenting frustration and annoyance with the world around him. Everything is fine, until it’s not!\nHost of the Q Radio Breakfast Show and Star of The Two Jonnies Late Night Lock In (RTE), The Blame Game (BBC), Comedy Central Live, along with hit appearances on some of the biggest comedy podcasts in the UK and Ireland. He is a frequent viral hit with over 50 million views amassed across social media.\n“Charming, Hilarious with some really powerful thinking underneath” - The Metro\n“Well paced, well written, delivers plenty of laughs” - The Mirror\n“Ferociously intelligent, Ryan is a great writer. Charming, hilarious and accessible with some really powerful thinking underneath it all.” - The Skinny"
   },
