@@ -1,37 +1,45 @@
 {
- "generated_at": "2026-11-30T03:38:33+00:00",
+ "generated_at": "2026-12-01T03:40:03+00:00",
  "compared_with": "previous events-latest.json",
  "complete": true,
- "new": [],
- "changed": [
+ "new": [
   {
-   "id": 153118,
-   "name": "Andrew Ryan: Honest Capacity",
-   "start_datetime": "2027-04-03 19:30:00",
-   "changes": {
-    "price_min": {
-     "from": null,
-     "to": 18.0
-    },
-    "price_max": {
-     "from": null,
-     "to": 18.0
-    },
-    "tickets": {
-     "from": null,
-     "to": [
-      {
-       "name": "Standard",
-       "price": 18.0
-      },
-      {
-       "name": "Disabled",
-       "price": 18.0
-      }
-     ]
-    }
-   }
+   "id": 185769,
+   "name": "Crochet Christmas Workshop",
+   "start_datetime": "2026-12-07 12:30:00",
+   "change": "new"
+  },
+  {
+   "id": 186000,
+   "name": "Introduction to Jewellery Making (Monday or Friday)",
+   "start_datetime": "2027-01-04 10:00:00",
+   "change": "new"
+  },
+  {
+   "id": 185998,
+   "name": "Alter Ego - Drama for Adults",
+   "start_datetime": "2027-01-05 08:00:00",
+   "change": "new"
+  },
+  {
+   "id": 185986,
+   "name": "Dance Happy - Adult Ballet Classes at 5.30pm and 6.40pm",
+   "start_datetime": "2027-01-12 17:30:00",
+   "change": "new"
+  },
+  {
+   "id": 186001,
+   "name": "Learn to Crochet course",
+   "start_datetime": "2027-01-12 19:30:00",
+   "change": "new"
+  },
+  {
+   "id": 186011,
+   "name": "Our ArtClub (Years 1-6)",
+   "start_datetime": "2027-01-14 16:45:00",
+   "change": "new"
   }
  ],
+ "changed": [],
  "removed": []
 }
