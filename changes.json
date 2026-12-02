@@ -1,45 +1,8 @@
 {
- "generated_at": "2026-12-01T03:40:03+00:00",
+ "generated_at": "2026-12-02T03:36:24+00:00",
  "compared_with": "previous events-latest.json",
  "complete": true,
- "new": [
-  {
-   "id": 185769,
-   "name": "Crochet Christmas Workshop",
-   "start_datetime": "2026-12-07 12:30:00",
-   "change": "new"
-  },
-  {
-   "id": 186000,
-   "name": "Introduction to Jewellery Making (Monday or Friday)",
-   "start_datetime": "2027-01-04 10:00:00",
-   "change": "new"
-  },
-  {
-   "id": 185998,
-   "name": "Alter Ego - Drama for Adults",
-   "start_datetime": "2027-01-05 08:00:00",
-   "change": "new"
-  },
-  {
-   "id": 185986,
-   "name": "Dance Happy - Adult Ballet Classes at 5.30pm and 6.40pm",
-   "start_datetime": "2027-01-12 17:30:00",
-   "change": "new"
-  },
-  {
-   "id": 186001,
-   "name": "Learn to Crochet course",
-   "start_datetime": "2027-01-12 19:30:00",
-   "change": "new"
-  },
-  {
-   "id": 186011,
-   "name": "Our ArtClub (Years 1-6)",
-   "start_datetime": "2027-01-14 16:45:00",
-   "change": "new"
-  }
- ],
+ "new": [],
  "changed": [],
  "removed": []
 }
