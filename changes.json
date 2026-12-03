@@ -1,8 +1,15 @@
 {
- "generated_at": "2026-12-02T03:36:24+00:00",
+ "generated_at": "2026-12-03T03:38:42+00:00",
  "compared_with": "previous events-latest.json",
  "complete": true,
- "new": [],
+ "new": [
+  {
+   "id": 184789,
+   "name": "Riverhouse Barn Choir  (MD: Johnny Kilhams)",
+   "start_datetime": "2027-01-12 10:00:00",
+   "change": "new"
+  }
+ ],
  "changed": [],
  "removed": []
 }

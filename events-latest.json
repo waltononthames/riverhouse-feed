@@ -1,87 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T03:36:24+00:00",
+ "generated_at": "2026-12-03T03:38:42+00:00",
  "source": "https://www.riverhousebarn.co.uk/browse",
  "complete": true,
  "pages_read": 9,
- "event_count": 97,
+ "event_count": 96,
  "events": [
-  {
-   "id": 169318,
-   "name": "Creative Stitch morning class Autumn Term 2026",
-   "url": "https://www.riverhousebarn.co.uk/events/169318",
-   "start_datetime": "2026-12-02 10:00:00",
-   "end_datetime": "2026-12-02 12:00:00",
-   "start_date": "Wednesday December 2, 2026",
-   "start_time": "10:00 AM",
-   "timezone": "Europe/London",
-   "description": "<p>This is a relaxed and friendly course. It offers a combination of techniques such as batik, felting and machine sewing along with more traditional hand embroidery.</p><p>On the first day students will only need a pen or pencil to make notes. Janet will have a printed copy of the project to hand out, as the first class is normally a lot of discussion about ways to approach the project.</p><p>Riverhouse doesn&rsquo;t supply materials for the class but Janet can always bring something for people who don&rsquo;t have relevant bits and bobs at home.</p><p><strong>Tutor</strong>: Janet McDonagh<br><strong>Cost</strong>: &pound;115 (ten weeks)<br><br><strong><em>Educational Course Refund Policy<br></em></strong><em>We will process refund&nbsp;requests as follows:</em></p><ul><li><p><em>If the request is&nbsp;made more than eight weeks before the course starts, a full refund will be&nbsp;returned, net of online booking charges, if any.</em></p></li><li><p><em>If the request is&nbsp;made less than eight weeks and more than one week before the course starts, a&nbsp;full refund, net of online booking charges, if any and minus a &pound;25 administration fee will be returned.</em></p></li><li><p><em>No refunds will be&nbsp;made if you withdraw from a course less&nbsp;than seven days before the commencement date of the course.</em></p></li><li><p><em>Once a course has begun, we will only consider granting refund requests in exceptional circumstances and any such refunds will be at the discretion of Riverhouse.</em></p></li></ul>",
-   "tags": [
-    "Classes"
-   ],
-   "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/5282895/conversions/Wm1fGV4DiUAPRMiW-thumb.jpg"
-   },
-   "venue": {
-    "id": 13134,
-    "name": "Riverhouse Barn",
-    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
-    "postcode": "KT12 2PF",
-    "latitude": "51.39014400",
-    "longitude": "-0.42155900"
-   },
-   "status": "Published",
-   "is_on_sale": false,
-   "is_out_of_stock": false,
-   "is_cancelled": false,
-   "schedule_id": null,
-   "schedule_name": null,
-   "booking_url": "https://www.riverhousebarn.co.uk/events/169318",
-   "price_min": null,
-   "price_max": null,
-   "is_free": false,
-   "tickets": null,
-   "image": "https://assets.nuwebgroup.com/public/media/production/5282895/conversions/Wm1fGV4DiUAPRMiW-thumb.jpg",
-   "description_text": "This is a relaxed and friendly course. It offers a combination of techniques such as batik, felting and machine sewing along with more traditional hand embroidery.\nOn the first day students will only need a pen or pencil to make notes. Janet will have a printed copy of the project to hand out, as the first class is normally a lot of discussion about ways to approach the project.\nRiverhouse doesn’t supply materials for the class but Janet can always bring something for people who don’t have relevant bits and bobs at home.\nTutor : Janet McDonagh\nCost : £115 (ten weeks)\nEducational Course Refund Policy\nWe will process refund requests as follows:\nIf the request is made more than eight weeks before the course starts, a full refund will be returned, net of online booking charges, if any.\nIf the request is made less than eight weeks and more than one week before the course starts, a full refund, net of online booking charges, if any and minus a £25 administration fee will be returned.\nNo refunds will be made if you withdraw from a course less than seven days before the commencement date of the course.\nOnce a course has begun, we will only consider granting refund requests in exceptional circumstances and any such refunds will be at the discretion of Riverhouse."
-  },
-  {
-   "id": 169328,
-   "name": "Creative Stitch afternoon class Autumn term 2026",
-   "url": "https://www.riverhousebarn.co.uk/events/169328",
-   "start_datetime": "2026-12-02 12:30:00",
-   "end_datetime": "2026-12-02 14:30:00",
-   "start_date": "Wednesday December 2, 2026",
-   "start_time": "12:30 PM",
-   "timezone": "Europe/London",
-   "description": "<p>This is a relaxed and friendly course. It offers a combination of techniques such as batik, felting and machine sewing along with more traditional hand embroidery.&nbsp;<br><br>On the first day students will only need a pen or pencil to make notes. Janet will have a printed copy of the project to hand out, as the first class is normally a lot of discussion about ways to approach the project.<br>Riverhouse doesn&rsquo;t supply materials for the class but Janet can always bring something for people who don&rsquo;t have relevant bits and bobs at home.<br><br><strong>Tutor</strong>: Janet McDonagh<br><strong>Cost</strong>: &pound;115 (ten weeks)<br><br><strong><em>Educational Course Refund Policy</em></strong><br><em>We will process refund&nbsp;requests as follows:</em></p><ul><li><p><em>If the request is&nbsp;made more than eight weeks before the course starts, a full refund will be&nbsp;returned, net of online booking charges, if any.</em></p></li><li><p><em>If the request is&nbsp;made less than eight weeks and more than one week before the course starts, a&nbsp;full refund, net of online booking charges, if any and minus a &pound;25 administration fee will be returned.</em></p></li><li><p><em>No refunds will be&nbsp;made if you withdraw from a course less&nbsp;than seven days before the commencement date of the course.</em></p></li><li><p><em>Once a course has begun, we will only consider granting refund requests in exceptional circumstances and any such refunds will be at the discretion of Riverhouse.</em></p></li></ul>",
-   "tags": [
-    "Classes"
-   ],
-   "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/5282984/conversions/5CqvjkH8QFwVnvts-thumb.jpg"
-   },
-   "venue": {
-    "id": 13134,
-    "name": "Riverhouse Barn",
-    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
-    "postcode": "KT12 2PF",
-    "latitude": "51.39014400",
-    "longitude": "-0.42155900"
-   },
-   "status": "Published",
-   "is_on_sale": false,
-   "is_out_of_stock": false,
-   "is_cancelled": false,
-   "schedule_id": null,
-   "schedule_name": null,
-   "booking_url": "https://www.riverhousebarn.co.uk/events/169328",
-   "price_min": null,
-   "price_max": null,
-   "is_free": false,
-   "tickets": null,
-   "image": "https://assets.nuwebgroup.com/public/media/production/5282984/conversions/5CqvjkH8QFwVnvts-thumb.jpg",
-   "description_text": "This is a relaxed and friendly course. It offers a combination of techniques such as batik, felting and machine sewing along with more traditional hand embroidery.\nOn the first day students will only need a pen or pencil to make notes. Janet will have a printed copy of the project to hand out, as the first class is normally a lot of discussion about ways to approach the project.\nRiverhouse doesn’t supply materials for the class but Janet can always bring something for people who don’t have relevant bits and bobs at home.\nTutor : Janet McDonagh\nCost : £115 (ten weeks)\nEducational Course Refund Policy\nWe will process refund requests as follows:\nIf the request is made more than eight weeks before the course starts, a full refund will be returned, net of online booking charges, if any.\nIf the request is made less than eight weeks and more than one week before the course starts, a full refund, net of online booking charges, if any and minus a £25 administration fee will be returned.\nNo refunds will be made if you withdraw from a course less than seven days before the commencement date of the course.\nOnce a course has begun, we will only consider granting refund requests in exceptional circumstances and any such refunds will be at the discretion of Riverhouse."
-  },
   {
    "id": 169338,
    "name": "Thursday Creative Stitch Autumn term 2026",
@@ -1692,6 +1616,45 @@
    "description_text": "Every Monday 6.30pm - 8.30pm\nProfessional models posing each week supported by internationally trained artist Stephen Jones Life Drawing (jonesstephenart.com)\nPlease book ahead by calling Stephen on 07565 908092 | £25 each class or discounts for multiple bookings | Walk-ins subject to space\nSupport, instruction and critique offered.\nYOU WILL NEED\n1. Paper A1 size max.\n2. Drawing board\n3. Charcoal/chalk or any type of pencil or pen\n4. Putty eraser or preferred. (No paint or liquid ink please)\n5. Bring an easel (recommended)\nOpen to all levels"
   },
   {
+   "id": 184789,
+   "name": "Riverhouse Barn Choir  (MD: Johnny Kilhams)",
+   "url": "https://www.riverhousebarn.co.uk/events/184789",
+   "start_datetime": "2027-01-12 10:00:00",
+   "end_datetime": "2027-01-12 11:30:00",
+   "start_date": "Tuesday January 12, 2027",
+   "start_time": "10:00 AM",
+   "timezone": "Europe/London",
+   "description": "<p>--------------------------------------------------</p><p>Spring 2027!</p><p>The choir will resume on Tuesday 12 January 2027.</p><p>The 10 rehearsal dates are:</p><p>Jan 12, <em>19*,</em> 26<br>Feb 2, 9, <em>23*</em> ,<br>Mar 2, 9, <em>16*</em> , &amp; 23</p><p>10 am to 11:30 am</p><p><strong>Shorter session on 19 Jan, 23 Feb and 16 March</strong>: 10 am to 11:00am</p><p>To find out more about the&nbsp;choir, email&nbsp;Music Director Johnny Kilhams at&nbsp;<a href=\"mailto:jonathan.kilhams@gmail.com\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"a\"><em><u>jonathan.kilhams@gmail.com</u></em></a></p>",
+   "tags": [
+    "Classes",
+    "Music"
+   ],
+   "images": {
+    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6570220/conversions/HqeYoUt9hD82EOOP-thumb.jpg"
+   },
+   "venue": {
+    "id": 13134,
+    "name": "Riverhouse Barn",
+    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
+    "postcode": "KT12 2PF",
+    "latitude": "51.39014400",
+    "longitude": "-0.42155900"
+   },
+   "status": "Published",
+   "is_on_sale": true,
+   "is_out_of_stock": false,
+   "is_cancelled": false,
+   "schedule_id": 9492,
+   "schedule_name": "Riverhouse Barn Choir - Autumn Term 2026 (MD: Johnny Kilhams)",
+   "booking_url": "https://www.riverhousebarn.co.uk/events/184789",
+   "price_min": null,
+   "price_max": null,
+   "is_free": false,
+   "tickets": null,
+   "image": "https://assets.nuwebgroup.com/public/media/production/6570220/conversions/HqeYoUt9hD82EOOP-thumb.jpg",
+   "description_text": "--------------------------------------------------\nSpring 2027!\nThe choir will resume on Tuesday 12 January 2027.\nThe 10 rehearsal dates are:\nJan 12, 19*, 26\nFeb 2, 9, 23* ,\nMar 2, 9, 16* , & 23\n10 am to 11:30 am\nShorter session on 19 Jan, 23 Feb and 16 March : 10 am to 11:00am\nTo find out more about the choir, email Music Director Johnny Kilhams at jonathan.kilhams@gmail.com"
+  },
+  {
    "id": 185986,
    "name": "Dance Happy - Adult Ballet Classes at 5.30pm and 6.40pm",
    "url": "https://www.riverhousebarn.co.uk/events/185986",
@@ -2689,7 +2652,7 @@
    "start_date": "Thursday February 18, 2027",
    "start_time": "7:30 PM",
    "timezone": "Europe/London",
-   "description": "<p>During the Second World War, trade restrictions meant that medical supplies were in short supply, so the British government set up County Herb Committees to coordinate the gathering, drying and processing of wild medicinal herbs. Volunteers from the Women&rsquo;s Institute as well as Scouts and school children were enlisted to help. In Surrey, collectors were paid 2d per oz for foxglove seeds and 3d per lb for rose hips, and Surrey History Centre holds records of the local campaign and people who contributed. This is a fascinating and perhaps forgotten story of the war effort. In a panel conversation, we&rsquo;ll learn what was being collected and why, including how the Royal Botanic Gardens, Kew, were also involved.</p><p>Chairing the panel will be Sally Flatman, a former BBC Radio 4 producer. In her podcast, Our Plant Stories, she digs into the stories that plants tell us about people and places.  The Times described it as &ldquo;pick of the gardening podcasts&rdquo;. Other guest panellists will include Kayleigh Sinclair, &lsquo;The Historical Herbologist&rsquo;, who frequently gives talks at RHS Wisley. This discussion will be recorded for a future podcast episode.</p><p>Presented by Elmbridge Borough Council in association with Riverhouse Barn Arts Centre</p><p></p><p></p><p>Photo credits:</p><p></p><p>- Rose Hips Poster. Reproduced by permission of Surrey History Centre</p><p></p>",
+   "description": "<p>During the Second World War, trade restrictions meant that medical supplies were in short supply, so the British government set up County Herb Committees to coordinate the gathering, drying and processing of wild medicinal herbs. Volunteers from the Women&rsquo;s Institute as well as Scouts and school children were enlisted to help. In Surrey, collectors were paid 2d per oz for foxglove seeds and 3d per lb for rose hips, and Surrey History Centre holds records of the local campaign and people who contributed. This is a fascinating and perhaps forgotten story of the war effort. In a panel conversation, we&rsquo;ll learn what was being collected and why, including how the Royal Botanic Gardens, Kew, were also involved.</p><p>Chairing the panel will be Sally Flatman, a former BBC Radio 4 producer. In her podcast, Our Plant Stories, she digs into the stories that plants tell us about people and places. The Times described it as &ldquo;pick of the gardening podcasts&rdquo;. Other guest panellists will include Kayleigh Sinclair, &lsquo;The Historical Herbologist&rsquo;, who frequently gives talks at RHS Wisley. This discussion will be recorded for a future podcast episode.</p><p>Presented by Elmbridge Borough Council in association with Riverhouse Barn Arts Centre</p><p>This talk is programmed to link in with Elmbridge Museum's exhibition  - \"Full Bloom: Inspired by Plants and Pollinators\" in the Robert Phillips gallery from Saturday 30 Jan to Sunday 21 Feb 2027.</p><p></p><p></p><p>Photo credits:</p><p></p><p>- Rose Hips Poster. Reproduced by permission of Surrey History Centre</p><p></p>",
    "tags": [
     "Talks"
    ],
@@ -2721,7 +2684,7 @@
     }
    ],
    "image": "https://assets.nuwebgroup.com/public/media/production/6429353/conversions/oCRMt3xuHRAJ50Mq-thumb.jpg",
-   "description_text": "During the Second World War, trade restrictions meant that medical supplies were in short supply, so the British government set up County Herb Committees to coordinate the gathering, drying and processing of wild medicinal herbs. Volunteers from the Women’s Institute as well as Scouts and school children were enlisted to help. In Surrey, collectors were paid 2d per oz for foxglove seeds and 3d per lb for rose hips, and Surrey History Centre holds records of the local campaign and people who contributed. This is a fascinating and perhaps forgotten story of the war effort. In a panel conversation, we’ll learn what was being collected and why, including how the Royal Botanic Gardens, Kew, were also involved.\nChairing the panel will be Sally Flatman, a former BBC Radio 4 producer. In her podcast, Our Plant Stories, she digs into the stories that plants tell us about people and places. The Times described it as “pick of the gardening podcasts”. Other guest panellists will include Kayleigh Sinclair, ‘The Historical Herbologist’, who frequently gives talks at RHS Wisley. This discussion will be recorded for a future podcast episode.\nPresented by Elmbridge Borough Council in association with Riverhouse Barn Arts Centre\nPhoto credits:\n- Rose Hips Poster. Reproduced by permission of Surrey History Centre"
+   "description_text": "During the Second World War, trade restrictions meant that medical supplies were in short supply, so the British government set up County Herb Committees to coordinate the gathering, drying and processing of wild medicinal herbs. Volunteers from the Women’s Institute as well as Scouts and school children were enlisted to help. In Surrey, collectors were paid 2d per oz for foxglove seeds and 3d per lb for rose hips, and Surrey History Centre holds records of the local campaign and people who contributed. This is a fascinating and perhaps forgotten story of the war effort. In a panel conversation, we’ll learn what was being collected and why, including how the Royal Botanic Gardens, Kew, were also involved.\nChairing the panel will be Sally Flatman, a former BBC Radio 4 producer. In her podcast, Our Plant Stories, she digs into the stories that plants tell us about people and places. The Times described it as “pick of the gardening podcasts”. Other guest panellists will include Kayleigh Sinclair, ‘The Historical Herbologist’, who frequently gives talks at RHS Wisley. This discussion will be recorded for a future podcast episode.\nPresented by Elmbridge Borough Council in association with Riverhouse Barn Arts Centre\nThis talk is programmed to link in with Elmbridge Museum's exhibition - \"Full Bloom: Inspired by Plants and Pollinators\" in the Robert Phillips gallery from Saturday 30 Jan to Sunday 21 Feb 2027.\nPhoto credits:\n- Rose Hips Poster. Reproduced by permission of Surrey History Centre"
   },
   {
    "id": 184993,
