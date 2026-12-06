@@ -1,97 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T03:34:41+00:00",
+ "generated_at": "2026-12-06T03:30:02+00:00",
  "source": "https://www.riverhousebarn.co.uk/browse",
  "complete": true,
  "pages_read": 8,
- "event_count": 90,
+ "event_count": 88,
  "events": [
-  {
-   "id": 180868,
-   "name": "Woodcarvers Autumn term -  in the Toshiba Studio",
-   "url": "https://www.riverhousebarn.co.uk/events/180868",
-   "start_datetime": "2026-12-05 10:00:00",
-   "end_datetime": "2026-12-05 12:30:00",
-   "start_date": "Saturday December 5, 2026",
-   "start_time": "10:00 AM",
-   "timezone": "Europe/London",
-   "description": "<p>Join our friendly, informal&nbsp;group of woodcarvers where we don't have a tutor so we all 'chip' in to help each other.&nbsp; You can attempt any project you wish - the only limitation are the tools we have, size of wood and your imagination!<br><br>Some wood is available but it would be better if you brought your own.&nbsp; Lime is an excellent wood to carve but an old post can be just as good.&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br><br><em>&pound;8 per session&nbsp;- tools available but feel free to bring your own.</em>&nbsp;<strong><br></strong></p><p><strong><u>Autumn TERM DATES 2026</u></strong></p><p>Saturday 26 Sept | 10 Oct | 24 Oct| 7 Nov | 21 Nov | 5 Dec (fortnightly during term time)<br><br></p>",
-   "tags": [
-    "Classes"
-   ],
-   "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6167178/conversions/gkDhCMS8lqhBmzHi-thumb.jpg"
-   },
-   "venue": {
-    "id": 13134,
-    "name": "Riverhouse Barn",
-    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
-    "postcode": "KT12 2PF",
-    "latitude": "51.39014400",
-    "longitude": "-0.42155900"
-   },
-   "status": "Published",
-   "is_on_sale": true,
-   "is_out_of_stock": false,
-   "is_cancelled": false,
-   "schedule_id": 10055,
-   "schedule_name": "Woodcarvers Autumn term -  in the Toshiba Studio",
-   "booking_url": "https://www.riverhousebarn.co.uk/events/180868",
-   "price_min": null,
-   "price_max": null,
-   "is_free": false,
-   "tickets": null,
-   "image": "https://assets.nuwebgroup.com/public/media/production/6167178/conversions/gkDhCMS8lqhBmzHi-thumb.jpg",
-   "description_text": "Join our friendly, informal group of woodcarvers where we don't have a tutor so we all 'chip' in to help each other. You can attempt any project you wish - the only limitation are the tools we have, size of wood and your imagination!\nSome wood is available but it would be better if you brought your own. Lime is an excellent wood to carve but an old post can be just as good.\n£8 per session - tools available but feel free to bring your own.\nAutumn TERM DATES 2026\nSaturday 26 Sept | 10 Oct | 24 Oct| 7 Nov | 21 Nov | 5 Dec (fortnightly during term time)"
-  },
-  {
-   "id": 156474,
-   "name": "A Merry Swingin' Christmas With Sing That Swing!",
-   "url": "https://www.riverhousebarn.co.uk/events/156474",
-   "start_datetime": "2026-12-05 20:00:00",
-   "end_datetime": "2026-12-05 22:00:00",
-   "start_date": "Saturday December 5, 2026",
-   "start_time": "8:00 PM",
-   "timezone": "Europe/London",
-   "description": "<p><strong>Sing That Swing!</strong> are back for Christmas, bringing vintage festive magic to the Riverhouse Barn with smooth Sinatra style, Darin swagger and Garland sparkle. </p><p>Kitty Malone, Ruby Francis and Johnny Mack deliver sizzling vocals, cheeky charm and all your favourite Christmas classics for a feel&#8209;good festive night out!</p><p></p>",
-   "tags": [
-    "Jazz",
-    "Music"
-   ],
-   "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/4553904/conversions/2ejKSWRSyRwgrMyZ-thumb.jpg"
-   },
-   "venue": {
-    "id": 13134,
-    "name": "Riverhouse Barn",
-    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
-    "postcode": "KT12 2PF",
-    "latitude": "51.39014400",
-    "longitude": "-0.42155900"
-   },
-   "status": "Published",
-   "is_on_sale": true,
-   "is_out_of_stock": false,
-   "is_cancelled": false,
-   "schedule_id": null,
-   "schedule_name": null,
-   "booking_url": "https://www.riverhousebarn.co.uk/events/156474",
-   "price_min": 18.0,
-   "price_max": 18.0,
-   "is_free": false,
-   "tickets": [
-    {
-     "name": "Standard",
-     "price": 18.0
-    },
-    {
-     "name": "Disabled",
-     "price": 18.0
-    }
-   ],
-   "image": "https://assets.nuwebgroup.com/public/media/production/4553904/conversions/2ejKSWRSyRwgrMyZ-thumb.jpg",
-   "description_text": "Sing That Swing! are back for Christmas, bringing vintage festive magic to the Riverhouse Barn with smooth Sinatra style, Darin swagger and Garland sparkle.\nKitty Malone, Ruby Francis and Johnny Mack deliver sizzling vocals, cheeky charm and all your favourite Christmas classics for a feel‑good festive night out!"
-  },
   {
    "id": 180971,
    "name": "Jazz & Beer - Enrico Tomasso's Riverboat Shufflers",
