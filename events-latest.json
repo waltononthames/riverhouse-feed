@@ -1,59 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T03:30:02+00:00",
+ "generated_at": "2026-12-07T03:29:01+00:00",
  "source": "https://www.riverhousebarn.co.uk/browse",
  "complete": true,
  "pages_read": 8,
- "event_count": 88,
+ "event_count": 90,
  "events": [
-  {
-   "id": 180971,
-   "name": "Jazz & Beer - Enrico Tomasso's Riverboat Shufflers",
-   "url": "https://www.riverhousebarn.co.uk/events/180971",
-   "start_datetime": "2026-12-06 12:15:00",
-   "end_datetime": "2026-12-06 14:15:00",
-   "start_date": "Sunday December 6, 2026",
-   "start_time": "12:15 PM",
-   "timezone": "Europe/London",
-   "description": "<p>Here&rsquo;s a band that breathes new life into the golden era of jazz, with the cream of the classic jazz players around today. All masters of their craft creating new versions of old gems, lead by the incomparable  Enrico Tomasso on trumpet..</p><p></p>",
-   "tags": [
-    "Jazz",
-    "Music"
-   ],
-   "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6182663/conversions/w1p8UYyVEVLUNZ3f-thumb.jpg"
-   },
-   "venue": {
-    "id": 13134,
-    "name": "Riverhouse Barn",
-    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
-    "postcode": "KT12 2PF",
-    "latitude": "51.39014400",
-    "longitude": "-0.42155900"
-   },
-   "status": "Published",
-   "is_on_sale": true,
-   "is_out_of_stock": false,
-   "is_cancelled": false,
-   "schedule_id": null,
-   "schedule_name": null,
-   "booking_url": "https://www.riverhousebarn.co.uk/events/180971",
-   "price_min": 15.0,
-   "price_max": 15.0,
-   "is_free": false,
-   "tickets": [
-    {
-     "name": "Standard",
-     "price": 15.0
-    },
-    {
-     "name": "Disabled",
-     "price": 15.0
-    }
-   ],
-   "image": "https://assets.nuwebgroup.com/public/media/production/6182663/conversions/w1p8UYyVEVLUNZ3f-thumb.jpg",
-   "description_text": "Here’s a band that breathes new life into the golden era of jazz, with the cream of the classic jazz players around today. All masters of their craft creating new versions of old gems, lead by the incomparable Enrico Tomasso on trumpet.."
-  },
   {
    "id": 178427,
    "name": "Introduction to Jewellery Making (Monday or Friday)",
@@ -2351,6 +2303,54 @@
    "description_text": "During the Second World War, trade restrictions meant that medical supplies were in short supply, so the British government set up County Herb Committees to coordinate the gathering, drying and processing of wild medicinal herbs. Volunteers from the Women’s Institute as well as Scouts and school children were enlisted to help. In Surrey, collectors were paid 2d per oz for foxglove seeds and 3d per lb for rose hips, and Surrey History Centre holds records of the local campaign and people who contributed. This is a fascinating and perhaps forgotten story of the war effort. In a panel conversation, we’ll learn what was being collected and why, including how the Royal Botanic Gardens, Kew, were also involved.\nChairing the panel will be Sally Flatman, a former BBC Radio 4 producer. In her podcast, Our Plant Stories, she digs into the stories that plants tell us about people and places. The Times described it as “pick of the gardening podcasts”. Other guest panellists will include Kayleigh Sinclair, ‘The Historical Herbologist’, who frequently gives talks at RHS Wisley. This discussion will be recorded for a future podcast episode.\nPresented by Elmbridge Borough Council in association with Riverhouse Barn Arts Centre\nThis talk is programmed to link in with Elmbridge Museum's exhibition - \"Full Bloom: Inspired by Plants and Pollinators\" in the Robert Phillips gallery from Saturday 30 Jan to Sunday 21 Feb 2027.\nPhoto credits:\n- Rose Hips Poster. Reproduced by permission of Surrey History Centre"
   },
   {
+   "id": 189312,
+   "name": "STEPHENS AND BOULTING!",
+   "url": "https://www.riverhousebarn.co.uk/events/189312",
+   "start_datetime": "2027-02-20 19:30:00",
+   "end_datetime": "2027-02-20 21:30:00",
+   "start_date": "Saturday February 20, 2027",
+   "start_time": "7:30 PM",
+   "timezone": "Europe/London",
+   "description": "<p>Cycling commentators <strong>MATT STEPHENS</strong> and <strong>NED BOULTING</strong> host a one-off, never-before-attempted experimental evening of unscripted cycling improvisation. Podcast listeners to their Italian adventures during the Giro d&rsquo;Italia will know what to expect: fantastical tales from imaginary Tour of Britain stages, tax-evading Clangers and puffer jacket zippers that talk. There may, at some points, be some actual true stuff in the show, but every effort will be made to keep this to a minimum.</p><p></p>",
+   "tags": [
+    "Special Events",
+    "Talks"
+   ],
+   "images": {
+    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6781842/conversions/ad0UU2Ze38nFV538-thumb.jpg"
+   },
+   "venue": {
+    "id": 13134,
+    "name": "Riverhouse Barn",
+    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
+    "postcode": "KT12 2PF",
+    "latitude": "51.39014400",
+    "longitude": "-0.42155900"
+   },
+   "status": "Published",
+   "is_on_sale": true,
+   "is_out_of_stock": false,
+   "is_cancelled": false,
+   "schedule_id": null,
+   "schedule_name": null,
+   "booking_url": "https://www.riverhousebarn.co.uk/events/189312",
+   "price_min": 20.0,
+   "price_max": 20.0,
+   "is_free": false,
+   "tickets": [
+    {
+     "name": "Standard",
+     "price": 20.0
+    },
+    {
+     "name": "Disabled",
+     "price": 20.0
+    }
+   ],
+   "image": "https://assets.nuwebgroup.com/public/media/production/6781842/conversions/ad0UU2Ze38nFV538-thumb.jpg",
+   "description_text": "Cycling commentators MATT STEPHENS and NED BOULTING host a one-off, never-before-attempted experimental evening of unscripted cycling improvisation. Podcast listeners to their Italian adventures during the Giro d’Italia will know what to expect: fantastical tales from imaginary Tour of Britain stages, tax-evading Clangers and puffer jacket zippers that talk. There may, at some points, be some actual true stuff in the show, but every effort will be made to keep this to a minimum."
+  },
+  {
    "id": 184993,
    "name": "Jazz & Beer - The Forest Hill Owls",
    "url": "https://www.riverhousebarn.co.uk/events/184993",
@@ -2740,6 +2740,54 @@
    "tickets": null,
    "image": "https://assets.nuwebgroup.com/public/media/production/5954616/conversions/UvqArrjbP90L4aPp-thumb.jpg",
    "description_text": "Every Monday 6.30pm - 8.30pm\nProfessional models posing each week supported by internationally trained artist Stephen Jones Life Drawing (jonesstephenart.com)\nPlease book ahead by calling Stephen on 07565 908092 | £25 each class or discounts for multiple bookings | Walk-ins subject to space\nSupport, instruction and critique offered.\nYOU WILL NEED\n1. Paper A1 size max.\n2. Drawing board\n3. Charcoal/chalk or any type of pencil or pen\n4. Putty eraser or preferred. (No paint or liquid ink please)\n5. Bring an easel (recommended)\nOpen to all levels"
+  },
+  {
+   "id": 189300,
+   "name": "Jazz & Beer - Hugh Crozier’s Incomparables",
+   "url": "https://www.riverhousebarn.co.uk/events/189300",
+   "start_datetime": "2027-03-21 12:15:00",
+   "end_datetime": "2027-03-21 14:15:00",
+   "start_date": "Sunday March 21, 2027",
+   "start_time": "12:15 PM",
+   "timezone": "Europe/London",
+   "description": "<p>Named after Jelly Roll Morton&rsquo;s Incomparables, Hugh Crozier leads a quintet of top quality musicians playing music by Jelly, The Hot 5 and other music of the era.<br>Their repertoire leans heavily into classic early-20th-century jazz and rags, including numbers like&nbsp;<em>\"Ace in the Hole,\"\"King Porter Stomp,\"</em>&nbsp;<em>\"Maple Leaf Rag,\"</em>&nbsp;<em>\"Potato Head Blues,\"</em>&nbsp;and&nbsp;<em>\"Snake Rag.\"</em>&nbsp;..</p><p></p><p></p>",
+   "tags": [
+    "Jazz",
+    "Music"
+   ],
+   "images": {
+    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6781075/conversions/s3XZRW3UtMcOhZod-thumb.jpg"
+   },
+   "venue": {
+    "id": 13134,
+    "name": "Riverhouse Barn",
+    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
+    "postcode": "KT12 2PF",
+    "latitude": "51.39014400",
+    "longitude": "-0.42155900"
+   },
+   "status": "Published",
+   "is_on_sale": true,
+   "is_out_of_stock": false,
+   "is_cancelled": false,
+   "schedule_id": null,
+   "schedule_name": null,
+   "booking_url": "https://www.riverhousebarn.co.uk/events/189300",
+   "price_min": 15.0,
+   "price_max": 15.0,
+   "is_free": false,
+   "tickets": [
+    {
+     "name": "Standard",
+     "price": 15.0
+    },
+    {
+     "name": "Disabled",
+     "price": 15.0
+    }
+   ],
+   "image": "https://assets.nuwebgroup.com/public/media/production/6781075/conversions/s3XZRW3UtMcOhZod-thumb.jpg",
+   "description_text": "Named after Jelly Roll Morton’s Incomparables, Hugh Crozier leads a quintet of top quality musicians playing music by Jelly, The Hot 5 and other music of the era.\nTheir repertoire leans heavily into classic early-20th-century jazz and rags, including numbers like \"Ace in the Hole,\"\"King Porter Stomp,\" \"Maple Leaf Rag,\" \"Potato Head Blues,\" and \"Snake Rag.\" .."
   },
   {
    "id": 178620,
@@ -3572,6 +3620,54 @@
    "tickets": null,
    "image": "https://assets.nuwebgroup.com/public/media/production/5954642/conversions/UvqArrjbP90L4aPp-thumb.jpg",
    "description_text": "Every Monday 6.30pm - 8.30pm\nProfessional models posing each week supported by internationally trained artist Stephen Jones Life Drawing (jonesstephenart.com)\nPlease book ahead by calling Stephen on 07565 908092 | £25 each class or discounts for multiple bookings | Walk-ins subject to space\nSupport, instruction and critique offered.\nYOU WILL NEED\n1. Paper A1 size max.\n2. Drawing board\n3. Charcoal/chalk or any type of pencil or pen\n4. Putty eraser or preferred. (No paint or liquid ink please)\n5. Bring an easel (recommended)\nOpen to all levels"
+  },
+  {
+   "id": 189305,
+   "name": "Jazz & Beer - Paula Jackman’s Jazz Masters",
+   "url": "https://www.riverhousebarn.co.uk/events/189305",
+   "start_datetime": "2027-05-16 12:15:00",
+   "end_datetime": "2027-05-16 14:15:00",
+   "start_date": "Sunday May 16, 2027",
+   "start_time": "12:15 PM",
+   "timezone": "Europe/London",
+   "description": "<p>Paula launched her 'Jazz Masters' as a tribute to her late husband, and fabulous banjoist, Brian Masters, in 2022. Since then the band has played at venues across the UK, Czech Republic and Germany.The band offers a mixture of well-known tunes and those that are more obscure but deserve to be well-known. Many of the tunes are arranged by Hugh Crozier who, as well as being Paula's husband, is the pianist and vocalist with the band...</p><p>Regular Line Up:<br><strong>Paula Jackman</strong> - reeds<br><strong>'Magic' Mike Henry</strong> - cornet<br><strong>Paul Taylor</strong> - trombone<br><strong>Hugh Crozier</strong> - piano and vocals<br><strong>'Lord' Marc Easener</strong> - sousaphone<br><strong>John Watson</strong> - drums<br></p><p></p>",
+   "tags": [
+    "Jazz",
+    "Music"
+   ],
+   "images": {
+    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6781240/conversions/2cBZYmeWgZgzQZAz-thumb.jpg"
+   },
+   "venue": {
+    "id": 13134,
+    "name": "Riverhouse Barn",
+    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
+    "postcode": "KT12 2PF",
+    "latitude": "51.39014400",
+    "longitude": "-0.42155900"
+   },
+   "status": "Published",
+   "is_on_sale": true,
+   "is_out_of_stock": false,
+   "is_cancelled": false,
+   "schedule_id": null,
+   "schedule_name": null,
+   "booking_url": "https://www.riverhousebarn.co.uk/events/189305",
+   "price_min": 15.0,
+   "price_max": 15.0,
+   "is_free": false,
+   "tickets": [
+    {
+     "name": "Standard",
+     "price": 15.0
+    },
+    {
+     "name": "Disabled",
+     "price": 15.0
+    }
+   ],
+   "image": "https://assets.nuwebgroup.com/public/media/production/6781240/conversions/2cBZYmeWgZgzQZAz-thumb.jpg",
+   "description_text": "Paula launched her 'Jazz Masters' as a tribute to her late husband, and fabulous banjoist, Brian Masters, in 2022. Since then the band has played at venues across the UK, Czech Republic and Germany.The band offers a mixture of well-known tunes and those that are more obscure but deserve to be well-known. Many of the tunes are arranged by Hugh Crozier who, as well as being Paula's husband, is the pianist and vocalist with the band...\nRegular Line Up:\nPaula Jackman - reeds\n'Magic' Mike Henry - cornet\nPaul Taylor - trombone\nHugh Crozier - piano and vocals\n'Lord' Marc Easener - sousaphone\nJohn Watson - drums"
   },
   {
    "id": 181804,

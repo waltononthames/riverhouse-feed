@@ -1,8 +1,27 @@
 {
- "generated_at": "2026-12-06T03:30:02+00:00",
+ "generated_at": "2026-12-07T03:29:01+00:00",
  "compared_with": "previous events-latest.json",
  "complete": true,
- "new": [],
+ "new": [
+  {
+   "id": 189312,
+   "name": "STEPHENS AND BOULTING!",
+   "start_datetime": "2027-02-20 19:30:00",
+   "change": "new"
+  },
+  {
+   "id": 189300,
+   "name": "Jazz & Beer - Hugh Crozier’s Incomparables",
+   "start_datetime": "2027-03-21 12:15:00",
+   "change": "new"
+  },
+  {
+   "id": 189305,
+   "name": "Jazz & Beer - Paula Jackman’s Jazz Masters",
+   "start_datetime": "2027-05-16 12:15:00",
+   "change": "new"
+  }
+ ],
  "changed": [],
  "removed": []
 }
