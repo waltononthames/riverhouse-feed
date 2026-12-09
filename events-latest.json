@@ -1,89 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T03:33:03+00:00",
+ "generated_at": "2026-12-09T03:38:14+00:00",
  "source": "https://www.riverhousebarn.co.uk/browse",
  "complete": true,
  "pages_read": 8,
- "event_count": 88,
+ "event_count": 86,
  "events": [
-  {
-   "id": 171264,
-   "name": "Dance Happy - Adult Ballet Classes at 5.30pm and 6.40pm",
-   "url": "https://www.riverhousebarn.co.uk/events/171264",
-   "start_datetime": "2026-12-08 17:30:00",
-   "end_datetime": "2026-12-08 19:40:00",
-   "start_date": "Tuesday December 8, 2026",
-   "start_time": "5:30 PM",
-   "timezone": "Europe/London",
-   "description": "<p>Excellent for improving core strength, posture and confidence. The classes begin with a barre workout and whilst some technique is tackled, the main focus is on the joy of movement and musicality.<br><br><strong>Jo runs two ballet classes on Tuesdays during term time:</strong></p><ul><li><p><strong>5.30pm - 6.30pm</strong></p></li><li><p><strong>6.40pm - 7.40pm</strong></p></li></ul><p><strong><em>Email&nbsp;jo_haley@hotmail.com&nbsp;for more info.<br></em></strong></p>",
-   "tags": [
-    "Classes",
-    "special event"
-   ],
-   "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/5428318/conversions/51H8FR8aHcbn5jEC-thumb.jpg"
-   },
-   "venue": {
-    "id": 13134,
-    "name": "Riverhouse Barn",
-    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
-    "postcode": "KT12 2PF",
-    "latitude": "51.39014400",
-    "longitude": "-0.42155900"
-   },
-   "status": "Published",
-   "is_on_sale": true,
-   "is_out_of_stock": false,
-   "is_cancelled": false,
-   "schedule_id": 9479,
-   "schedule_name": "Dance Happy - Adult Ballet Classes at 5.30pm and 6.40pm",
-   "booking_url": "https://www.riverhousebarn.co.uk/events/171264",
-   "price_min": null,
-   "price_max": null,
-   "is_free": false,
-   "tickets": null,
-   "image": "https://assets.nuwebgroup.com/public/media/production/5428318/conversions/51H8FR8aHcbn5jEC-thumb.jpg",
-   "description_text": "Excellent for improving core strength, posture and confidence. The classes begin with a barre workout and whilst some technique is tackled, the main focus is on the joy of movement and musicality.\nJo runs two ballet classes on Tuesdays during term time:\n5.30pm - 6.30pm\n6.40pm - 7.40pm\nEmail jo_haley@hotmail.com for more info."
-  },
-  {
-   "id": 178551,
-   "name": "Alter Ego - Drama for Adults",
-   "url": "https://www.riverhousebarn.co.uk/events/178551",
-   "start_datetime": "2026-12-08 20:00:00",
-   "end_datetime": "2026-12-08 21:30:00",
-   "start_date": "Tuesday December 8, 2026",
-   "start_time": "8:00 PM",
-   "timezone": "Europe/London",
-   "description": "<p><strong>Alter Ego, Adult Drama Classes</strong></p><p>Develop acting and performance skills, tap into your dramatic creativity and unleash your alter ego!<br><br>Through drama games and acting exercises our fun workshop-style sessions will give you the freedom to explore the process of making drama without the pressure of being in a production. Come along for a creative workout!</p><p><em>No experience necessary, new members can join at any stage of the term following a&nbsp;free taster session.</em><br><br><strong><u>To book, contact Caroline Dooley:</u></strong>&nbsp;</p><ul><li><p>Email: enquiries@drama4adults.com</p></li><li><p>Website: www.drama4adults.com</p></li></ul><p><strong>Days</strong>: Tuesdays: 8 &ndash; 9.30pm<br><strong>Cost:</strong>&nbsp;Dependent on how many weeks in the term&nbsp;</p>",
-   "tags": [
-    "Classes",
-    "special event"
-   ],
-   "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/5952710/conversions/ylmYh6VYXkEvJwGp-thumb.jpg"
-   },
-   "venue": {
-    "id": 13134,
-    "name": "Riverhouse Barn",
-    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
-    "postcode": "KT12 2PF",
-    "latitude": "51.39014400",
-    "longitude": "-0.42155900"
-   },
-   "status": "Published",
-   "is_on_sale": true,
-   "is_out_of_stock": false,
-   "is_cancelled": false,
-   "schedule_id": 9922,
-   "schedule_name": "Alter Ego - Drama for Adults",
-   "booking_url": "https://www.riverhousebarn.co.uk/events/178551",
-   "price_min": null,
-   "price_max": null,
-   "is_free": false,
-   "tickets": null,
-   "image": "https://assets.nuwebgroup.com/public/media/production/5952710/conversions/ylmYh6VYXkEvJwGp-thumb.jpg",
-   "description_text": "Alter Ego, Adult Drama Classes\nDevelop acting and performance skills, tap into your dramatic creativity and unleash your alter ego!\nThrough drama games and acting exercises our fun workshop-style sessions will give you the freedom to explore the process of making drama without the pressure of being in a production. Come along for a creative workout!\nNo experience necessary, new members can join at any stage of the term following a free taster session.\nTo book, contact Caroline Dooley:\nEmail: enquiries@drama4adults.com\nWebsite: www.drama4adults.com\nDays : Tuesdays: 8 – 9.30pm\nCost: Dependent on how many weeks in the term"
-  },
   {
    "id": 179359,
    "name": "Bell Farm Academy Exhibition",
@@ -1027,7 +949,7 @@
   },
   {
    "id": 185225,
-   "name": "Mixed Media Art Class - 10 week course Spring term 2027",
+   "name": "Mixed Media Art Class - Spring term 2027",
    "url": "https://www.riverhousebarn.co.uk/events/185225",
    "start_datetime": "2027-01-08 13:00:00",
    "end_datetime": "2027-01-08 15:00:00",

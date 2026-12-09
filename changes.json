@@ -1,80 +1,17 @@
 {
- "generated_at": "2026-12-08T03:33:03+00:00",
+ "generated_at": "2026-12-09T03:38:14+00:00",
  "compared_with": "previous events-latest.json",
  "complete": true,
- "new": [
-  {
-   "id": 189385,
-   "name": "Full Bloom: Inspired By Plants & Pollinators, presented by Elmbridge Museum",
-   "start_datetime": "2027-01-27 10:00:00",
-   "change": "new"
-  }
- ],
+ "new": [],
  "changed": [
   {
-   "id": 179359,
-   "name": "Bell Farm Academy Exhibition",
-   "start_datetime": "2026-12-09 10:00:00",
-   "changes": {
-    "name": {
-     "from": "Bell Farm Primary School Exhibition",
-     "to": "Bell Farm Academy Exhibition"
-    }
-   }
-  },
-  {
-   "id": 175294,
-   "name": "CHRISTMAS Lunchtime Concert - A Christmas Carol: a musical drama (‘melodrama’) for narrator, violin and piano",
-   "start_datetime": "2026-12-09 13:00:00",
-   "changes": {
-    "tickets": {
-     "from": [
-      {
-       "name": "Admission",
-       "price": 18.0
-      },
-      {
-       "name": "Disabled",
-       "price": 18.0
-      },
-      {
-       "name": "Concert Lunch at 11:30am (in the café)",
-       "price": 16.0
-      },
-      {
-       "name": "Concert Lunch at 14:00 (in the café)",
-       "price": 16.0
-      }
-     ],
-     "to": [
-      {
-       "name": "Admission",
-       "price": 18.0
-      },
-      {
-       "name": "Disabled",
-       "price": 18.0
-      },
-      {
-       "name": "Concert Lunch at 14:00 (in the café)",
-       "price": 16.0
-      }
-     ]
-    }
-   }
-  },
-  {
    "id": 185225,
-   "name": "Mixed Media Art Class - 10 week course Spring term 2027",
+   "name": "Mixed Media Art Class - Spring term 2027",
    "start_datetime": "2027-01-08 13:00:00",
    "changes": {
-    "start_datetime": {
-     "from": "2027-01-15 13:00:00",
-     "to": "2027-01-08 13:00:00"
-    },
-    "end_datetime": {
-     "from": "2027-01-15 15:00:00",
-     "to": "2027-01-08 15:00:00"
+    "name": {
+     "from": "Mixed Media Art Class - 10 week course Spring term 2027",
+     "to": "Mixed Media Art Class - Spring term 2027"
     }
    }
   }
