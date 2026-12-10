@@ -1,20 +1,40 @@
 {
- "generated_at": "2026-12-09T03:38:14+00:00",
+ "generated_at": "2026-12-10T03:30:23+00:00",
  "compared_with": "previous events-latest.json",
  "complete": true,
- "new": [],
- "changed": [
+ "new": [
   {
-   "id": 185225,
-   "name": "Mixed Media Art Class - Spring term 2027",
-   "start_datetime": "2027-01-08 13:00:00",
-   "changes": {
-    "name": {
-     "from": "Mixed Media Art Class - 10 week course Spring term 2027",
-     "to": "Mixed Media Art Class - Spring term 2027"
-    }
-   }
+   "id": 184774,
+   "name": "RC Sherriff Trust - Sherriff Talk and Silver Screen - January",
+   "start_datetime": "2027-01-19 11:30:00",
+   "change": "new"
+  },
+  {
+   "id": 184775,
+   "name": "RC Sherriff Trust - Sherriff Talk and Silver Screen - February",
+   "start_datetime": "2027-02-23 11:30:00",
+   "change": "new"
+  },
+  {
+   "id": 184776,
+   "name": "RC Sherriff Trust - Sherriff Talk and Silver Screen - March",
+   "start_datetime": "2027-03-16 11:30:00",
+   "change": "new"
+  },
+  {
+   "id": 189647,
+   "name": "Copy of Maiastra Concert - String Quartet with Arisa Fujita",
+   "start_datetime": "2027-04-09 19:30:00",
+   "change": "new"
   }
  ],
- "removed": []
+ "changed": [],
+ "removed": [
+  {
+   "id": 184768,
+   "name": "WHIMSICAL WONKI CHRISTMAS VILLAGE",
+   "start_datetime": "2026-12-12 13:30:00",
+   "change": "removed"
+  }
+ ]
 }
