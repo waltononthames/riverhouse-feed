@@ -1,40 +1,27 @@
 {
- "generated_at": "2026-12-10T03:30:23+00:00",
+ "generated_at": "2026-12-11T03:33:31+00:00",
  "compared_with": "previous events-latest.json",
  "complete": true,
  "new": [
   {
-   "id": 184774,
-   "name": "RC Sherriff Trust - Sherriff Talk and Silver Screen - January",
-   "start_datetime": "2027-01-19 11:30:00",
-   "change": "new"
-  },
-  {
-   "id": 184775,
-   "name": "RC Sherriff Trust - Sherriff Talk and Silver Screen - February",
-   "start_datetime": "2027-02-23 11:30:00",
-   "change": "new"
-  },
-  {
-   "id": 184776,
-   "name": "RC Sherriff Trust - Sherriff Talk and Silver Screen - March",
-   "start_datetime": "2027-03-16 11:30:00",
-   "change": "new"
-  },
-  {
-   "id": 189647,
-   "name": "Copy of Maiastra Concert - String Quartet with Arisa Fujita",
-   "start_datetime": "2027-04-09 19:30:00",
+   "id": 189726,
+   "name": "Maiastra Concert - String Quartet with Florence Cooke",
+   "start_datetime": "2027-09-11 19:30:00",
    "change": "new"
   }
  ],
- "changed": [],
- "removed": [
+ "changed": [
   {
-   "id": 184768,
-   "name": "WHIMSICAL WONKI CHRISTMAS VILLAGE",
-   "start_datetime": "2026-12-12 13:30:00",
-   "change": "removed"
+   "id": 189647,
+   "name": "Maiastra Concert - String Quartet with Arisa Fujita",
+   "start_datetime": "2027-04-09 19:30:00",
+   "changes": {
+    "name": {
+     "from": "Copy of Maiastra Concert - String Quartet with Arisa Fujita",
+     "to": "Maiastra Concert - String Quartet with Arisa Fujita"
+    }
+   }
   }
- ]
+ ],
+ "removed": []
 }
