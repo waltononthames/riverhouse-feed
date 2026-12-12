@@ -1,58 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T03:33:31+00:00",
+ "generated_at": "2026-12-12T03:36:10+00:00",
  "source": "https://www.riverhousebarn.co.uk/browse",
  "complete": true,
  "pages_read": 8,
- "event_count": 85,
+ "event_count": 87,
  "events": [
-  {
-   "id": 173950,
-   "name": "Mock Tudor Comedy Club - December",
-   "url": "https://www.riverhousebarn.co.uk/events/173950",
-   "start_datetime": "2026-12-11 20:00:00",
-   "end_datetime": "2026-12-11 22:30:00",
-   "start_date": "Friday December 11, 2026",
-   "start_time": "8:00 PM",
-   "timezone": "Europe/London",
-   "description": "<p>With headliner <strong>DOMINIC HOLLAND</strong>, plus the return of the fantastic MC, <strong>CERYS NELMES</strong> along with the very funny <strong>ALEX MITCHELL</strong> and introducing <strong>FREYA MALLARD</strong>!</p><p>Award-winning comedian, author, and broadcaster <strong>DOMINIC HOLLAND</strong> is one of the UK&rsquo;s most respected and versatile comic talents. With a career spanning stand-up, television, radio, and writing, Dominic has built a reputation for sharp observational humour delivered with intelligence, warmth, and impeccable timing. &nbsp;Dominic first rose to prominence after winning the prestigious Perrier Best Newcomer Award at the Edinburgh Festival Fringe, marking him out as a major force on the UK comedy circuit. Since then, he has become a regular headliner at leading comedy venues across the country and internationally, known for his polished performances and effortlessly engaging stage presence.<br>A familiar voice and face across British media, Dominic has appeared on numerous television and radio programmes, as well as writing and performing his own critically acclaimed shows. His work combines wit and insight, often drawing on family life, modern relationships, and the absurdities of everyday living.</p><p>TV credits include <em>Have I Got News For You, The Royal Variety Performance, Never Mind the Buzzcocks, The Stand Up Show (BBC), They Think It&rsquo;s All Over,</em> plus appearances on <em>Richard &amp; Judy, This Morning,</em> and <em>The One Show.<br></em>Despite his considerable efforts and many successes in comedy, Dominic admits that his greatest achievement in life is being a father to 4 boys &mdash; most notably to his eldest son, actor <strong>Tom Holland</strong> &mdash; a reality that inspired his bestselling non-fiction book <em>Eclipsed.</em></p><p>Our MC, <strong>CERYS NELMES</strong>, returns by popular demand having stormed her last two appearances with us! Cerys is a highly entertaining&nbsp;British stand-up comedian, award-winning MC, actress, and TV warm-up artist&nbsp;originating from the Cotswolds. Known for her cheerful West Country charm, sharp storytelling, and flawless audience interaction.&nbsp;&nbsp;</p><p>Also featuring<strong> </strong>on the bill is<strong> ALEX MITCHELL - </strong>an award-winning stand-up comedian, writer, actor and podcaster who has become one of the most exciting and distinctive new voices on the UK comedy circuit.&nbsp;&nbsp;Just eighteen months after his first open mic, Alex reached the final of Britain&rsquo;s Got Talent. The following year he was a finalist in the prestigious Leicester Square Theatre New Comedian of the Year competition. Since then he has become a regular at many of the UK&rsquo;s biggest comedy venues, performing in clubs and theatres including The Stand, Glee, Up the Creek, Backyard and Komedia Brighton, and, now, Mock Tudor Comedy! Alex is queer, autistic and disabled, and much of his work draws on these experiences. He has written and performed two critically acclaimed solo shows which sold out at the Edinburgh Festival Fringe in 2024 and 2025, toured across the UK, appeared on Rosie Jones&rsquo; Disability Comedy Extravaganza, Good Morning Britain, Lorraine, NextUp Comedy and Heart Radio, and provided tour support for Hal Cruttenden.&nbsp;Alex has fast become a favourite with audiences across the UK.</p><p>And introducing <strong>FREYA MALLARD</strong> - an English stand-up comedian, actor and writer known for her silly, smart and slightly absurd take on modern life. A regular performer across the UK comedy circuit, Freya has appeared at the Edinburgh Fringe, Glastonbury and Brighton Fringe, as well as on ITV2&rsquo;s&nbsp;<em>The Stand Up Sketch Show</em>&nbsp;and BBC radio and comedy programming. Her work has also built a significant online following, with millions of likes across social media platforms. Freya was shortlisted for the BBC New Comedy Award and named a Funny Women Awards One to Watch, alongside being a Leicester Square New Comedian finalist. Her debut Edinburgh show received critical acclaim, including a four-star for &lsquo;<em>The Bounce Back&rsquo;</em>.</p><p>Ages 18+ - adult themes and language</p><p><em>*Please respect the performers and fellow audience members by refraining from heckling, chatting or speaking out of turn while the acts are on stage. It can be distracting and negatively affect everyone's enjoyment of the show. Thank you for your co-operation.*</em></p><p><em>No filming of any of the acts' performances without permission. No outside drinks to be consumed on the premises. No pets allowed in the auditorium during the show. Sorry but smoking or vaping is not permitted anywhere on the premises, including our courtyard.</em></p><p>While we do try to ensure that our advertised line-ups remain as listed, changes may occasionally be necessary due to circumstances beyond our control. Line-ups are therefore subject to change without notice.</p>",
-   "tags": [
-    "Comedy"
-   ],
-   "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/5624665/conversions/rxfFCMwXhPC4kncE-thumb.jpg"
-   },
-   "venue": {
-    "id": 13134,
-    "name": "Riverhouse Barn",
-    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
-    "postcode": "KT12 2PF",
-    "latitude": "51.39014400",
-    "longitude": "-0.42155900"
-   },
-   "status": "Published",
-   "is_on_sale": true,
-   "is_out_of_stock": false,
-   "is_cancelled": false,
-   "schedule_id": null,
-   "schedule_name": null,
-   "booking_url": "https://www.riverhousebarn.co.uk/events/173950",
-   "price_min": 16.0,
-   "price_max": 16.0,
-   "is_free": false,
-   "tickets": [
-    {
-     "name": "Standard",
-     "price": 16.0
-    },
-    {
-     "name": "Disabled",
-     "price": 16.0
-    }
-   ],
-   "image": "https://assets.nuwebgroup.com/public/media/production/5624665/conversions/rxfFCMwXhPC4kncE-thumb.jpg",
-   "description_text": "With headliner DOMINIC HOLLAND , plus the return of the fantastic MC, CERYS NELMES along with the very funny ALEX MITCHELL and introducing FREYA MALLARD !\nAward-winning comedian, author, and broadcaster DOMINIC HOLLAND is one of the UK’s most respected and versatile comic talents. With a career spanning stand-up, television, radio, and writing, Dominic has built a reputation for sharp observational humour delivered with intelligence, warmth, and impeccable timing. Dominic first rose to prominence after winning the prestigious Perrier Best Newcomer Award at the Edinburgh Festival Fringe, marking him out as a major force on the UK comedy circuit. Since then, he has become a regular headliner at leading comedy venues across the country and internationally, known for his polished performances and effortlessly engaging stage presence.\nA familiar voice and face across British media, Dominic has appeared on numerous television and radio programmes, as well as writing and performing his own critically acclaimed shows. His work combines wit and insight, often drawing on family life, modern relationships, and the absurdities of everyday living.\nTV credits include Have I Got News For You, The Royal Variety Performance, Never Mind the Buzzcocks, The Stand Up Show (BBC), They Think It’s All Over, plus appearances on Richard & Judy, This Morning, and The One Show.\nDespite his considerable efforts and many successes in comedy, Dominic admits that his greatest achievement in life is being a father to 4 boys — most notably to his eldest son, actor Tom Holland — a reality that inspired his bestselling non-fiction book Eclipsed.\nOur MC, CERYS NELMES , returns by popular demand having stormed her last two appearances with us! Cerys is a highly entertaining British stand-up comedian, award-winning MC, actress, and TV warm-up artist originating from the Cotswolds. Known for her cheerful West Country charm, sharp storytelling, and flawless audience interaction.\nAlso featuring on the bill is ALEX MITCHELL - an award-winning stand-up comedian, writer, actor and podcaster who has become one of the most exciting and distinctive new voices on the UK comedy circuit. Just eighteen months after his first open mic, Alex reached the final of Britain’s Got Talent. The following year he was a finalist in the prestigious Leicester Square Theatre New Comedian of the Year competition. Since then he has become a regular at many of the UK’s biggest comedy venues, performing in clubs and theatres including The Stand, Glee, Up the Creek, Backyard and Komedia Brighton, and, now, Mock Tudor Comedy! Alex is queer, autistic and disabled, and much of his work draws on these experiences. He has written and performed two critically acclaimed solo shows which sold out at the Edinburgh Festival Fringe in 2024 and 2025, toured across the UK, appeared on Rosie Jones’ Disability Comedy Extravaganza, Good Morning Britain, Lorraine, NextUp Comedy and Heart Radio, and provided tour support for Hal Cruttenden. Alex has fast become a favourite with audiences across the UK.\nAnd introducing FREYA MALLARD - an English stand-up comedian, actor and writer known for her silly, smart and slightly absurd take on modern life. A regular performer across the UK comedy circuit, Freya has appeared at the Edinburgh Fringe, Glastonbury and Brighton Fringe, as well as on ITV2’s The Stand Up Sketch Show and BBC radio and comedy programming. Her work has also built a significant online following, with millions of likes across social media platforms. Freya was shortlisted for the BBC New Comedy Award and named a Funny Women Awards One to Watch, alongside being a Leicester Square New Comedian finalist. Her debut Edinburgh show received critical acclaim, including a four-star for ‘ The Bounce Back’ .\nAges 18+ - adult themes and language\n*Please respect the performers and fellow audience members by refraining from heckling, chatting or speaking out of turn while the acts are on stage. It can be distracting and negatively affect everyone's enjoyment of the show. Thank you for your co-operation.*\nNo filming of any of the acts' performances without permission. No outside drinks to be consumed on the premises. No pets allowed in the auditorium during the show. Sorry but smoking or vaping is not permitted anywhere on the premises, including our courtyard.\nWhile we do try to ensure that our advertised line-ups remain as listed, changes may occasionally be necessary due to circumstances beyond our control. Line-ups are therefore subject to change without notice."
-  },
   {
    "id": 179644,
    "name": "Riverhouse Christmas Cheer - A Special Fundraising Evening",
@@ -1264,6 +1217,53 @@
    "description_text": "Our creative ten week drawing course for adults is open to all levels of experience and will encourage you to release your creative energy.\nTutor : Janet McDonagh www.janetmcdonagh.co.uk\nCost (10 week course): £120*\nDuring the course we will look at working in different mediums, watercolour, pastels, acrylics as well as pencil and charcoal drawings. Some of the work will be observational and some will be looking at other artists' styles.\n*basic materials only provided\nThere are a few materials that can be used from the cupboards in the art room: pencils, charcoal, scissors, sharpeners and rubbers. Janet will bring a selection of paints for you try before you buy for yourself. She will also bring relevant paper for people to purchase if they don’t have any.\nEducational Course Refund Policy\nWe will process refund requests as follows:\nIf the request is made more than eight weeks before the course starts, a full refund will be returned, net of online booking charges, if any.\nIf the request is made less than eight weeks and more than one week before the course starts, a full refund, net of online booking charges, if any and minus a £25 administration fee will be returned.\nNo refunds will be made if you withdraw from a course less than seven days before the commencement date of the course.\nOnce a course has begun, we will only consider granting refund requests in exceptional circumstances and any such refunds will be at the discretion of Riverhouse."
   },
   {
+   "id": 190017,
+   "name": "Mock Tudor Comedy Club - January",
+   "url": "https://www.riverhousebarn.co.uk/events/190017",
+   "start_datetime": "2027-01-15 20:00:00",
+   "end_datetime": "2027-01-15 22:30:00",
+   "start_date": "Friday January 15, 2027",
+   "start_time": "8:00 PM",
+   "timezone": "Europe/London",
+   "description": "<p>We kick off 2027 with (double award winning) <em>Time Out Comedian of the Year</em> PAUL TONKINSON, plus three other top comedians from the UK comedy circuit. Watch this space for further announcements!... </p>",
+   "tags": [
+    "Comedy"
+   ],
+   "images": {
+    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6853597/conversions/Ldy2FqtAFOyR0b1L-thumb.jpg"
+   },
+   "venue": {
+    "id": 13134,
+    "name": "Riverhouse Barn",
+    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
+    "postcode": "KT12 2PF",
+    "latitude": "51.39014400",
+    "longitude": "-0.42155900"
+   },
+   "status": "Published",
+   "is_on_sale": true,
+   "is_out_of_stock": false,
+   "is_cancelled": false,
+   "schedule_id": null,
+   "schedule_name": null,
+   "booking_url": "https://www.riverhousebarn.co.uk/events/190017",
+   "price_min": 18.0,
+   "price_max": 18.0,
+   "is_free": false,
+   "tickets": [
+    {
+     "name": "Standard",
+     "price": 18.0
+    },
+    {
+     "name": "Disabled",
+     "price": 18.0
+    }
+   ],
+   "image": "https://assets.nuwebgroup.com/public/media/production/6853597/conversions/Ldy2FqtAFOyR0b1L-thumb.jpg",
+   "description_text": "We kick off 2027 with (double award winning) Time Out Comedian of the Year PAUL TONKINSON, plus three other top comedians from the UK comedy circuit. Watch this space for further announcements!..."
+  },
+  {
    "id": 185337,
    "name": "STEPPING OFF – From Beethoven to the Unexpected!",
    "url": "https://www.riverhousebarn.co.uk/events/185337",
@@ -1921,6 +1921,53 @@
    ],
    "image": "https://assets.nuwebgroup.com/public/media/production/6429353/conversions/oCRMt3xuHRAJ50Mq-thumb.jpg",
    "description_text": "During the Second World War, trade restrictions meant that medical supplies were in short supply, so the British government set up County Herb Committees to coordinate the gathering, drying and processing of wild medicinal herbs. Volunteers from the Women’s Institute as well as Scouts and school children were enlisted to help. In Surrey, collectors were paid 2d per oz for foxglove seeds and 3d per lb for rose hips, and Surrey History Centre holds records of the local campaign and people who contributed. This is a fascinating and perhaps forgotten story of the war effort. In a panel conversation, we’ll learn what was being collected and why, including how the Royal Botanic Gardens, Kew, were also involved.\nChairing the panel will be Sally Flatman, a former BBC Radio 4 producer. In her podcast, Our Plant Stories, she digs into the stories that plants tell us about people and places. The Times described it as “pick of the gardening podcasts”. Other guest panellists will include Kayleigh Sinclair, ‘The Historical Herbologist’, who frequently gives talks at RHS Wisley. This discussion will be recorded for a future podcast episode.\nPresented by Elmbridge Borough Council in association with Riverhouse Barn Arts Centre\nThis talk is programmed to link in with Elmbridge Museum's exhibition - \"Full Bloom: Inspired by Plants and Pollinators\" in the Robert Phillips gallery from Saturday 30 Jan to Sunday 21 Feb 2027.\nPhoto credits:\n- Rose Hips Poster. Reproduced by permission of Surrey History Centre"
+  },
+  {
+   "id": 190023,
+   "name": "Mock Tudor Comedy Club - February",
+   "url": "https://www.riverhousebarn.co.uk/events/190023",
+   "start_datetime": "2027-02-19 20:00:00",
+   "end_datetime": "2027-02-19 22:30:00",
+   "start_date": "Friday February 19, 2027",
+   "start_time": "8:00 PM",
+   "timezone": "Europe/London",
+   "description": "<p>With the \"...<strong><em>.fearless, brutal and beautiful&rdquo;  </em>SHAZIA MIRZA<em>  </em></strong>as<strong><em> </em></strong>headliner, plus three other top comedians from the UK comedy circuit. Watch this space for further announcements!...</p>",
+   "tags": [
+    "Comedy"
+   ],
+   "images": {
+    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6853885/conversions/jwMtTwn3dhnsAtVx-thumb.jpg"
+   },
+   "venue": {
+    "id": 13134,
+    "name": "Riverhouse Barn",
+    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
+    "postcode": "KT12 2PF",
+    "latitude": "51.39014400",
+    "longitude": "-0.42155900"
+   },
+   "status": "Published",
+   "is_on_sale": true,
+   "is_out_of_stock": false,
+   "is_cancelled": false,
+   "schedule_id": null,
+   "schedule_name": null,
+   "booking_url": "https://www.riverhousebarn.co.uk/events/190023",
+   "price_min": 18.0,
+   "price_max": 18.0,
+   "is_free": false,
+   "tickets": [
+    {
+     "name": "Standard",
+     "price": 18.0
+    },
+    {
+     "name": "Disabled",
+     "price": 18.0
+    }
+   ],
+   "image": "https://assets.nuwebgroup.com/public/media/production/6853885/conversions/jwMtTwn3dhnsAtVx-thumb.jpg",
+   "description_text": "With the \"... .fearless, brutal and beautiful” SHAZIA MIRZA as headliner, plus three other top comedians from the UK comedy circuit. Watch this space for further announcements!..."
   },
   {
    "id": 189312,
@@ -2614,7 +2661,7 @@
   },
   {
    "id": 184584,
-   "name": "Harbottle & Jonas",
+   "name": "Harbottle & Jonas - Walton Folk",
    "url": "https://www.riverhousebarn.co.uk/events/184584",
    "start_datetime": "2027-04-04 12:15:00",
    "end_datetime": "2027-04-04 14:15:00",
@@ -3545,6 +3592,54 @@
    ],
    "image": "https://assets.nuwebgroup.com/public/media/production/6652484/conversions/1vh21hycf7EG1onv-thumb.jpg",
    "description_text": "Three consecutive sell-out shows. One sensational violin duo. And now they're back!\nFollowing three years of sell-out performances at Riverhouse Barn, the sensational Red Hot Strings are back for another unforgettable evening of electrifying music and dazzling entertainment!\nBlending the beauty and elegance of classical music with the energy of contemporary pop, rock and dance, this dynamic female duo perform on both classical violins and spectacular LED electric violins, delivering a thrilling musical and visual experience.\nFresh from their appearance on the hit TV series The Real Housewives of London , performances aboard Saga cruise ships and BBC Radio airplay, Red Hot Strings continue to captivate audiences with their unique sound, infectious energy and stunning musicianship.\nHaving performed alongside some of the biggest names in music, including Adele, Beyoncé, Madonna, Rod Stewart, George Michael and Andrea Bocelli, the duo bring an extraordinary wealth of experience to the stage. Expect a fabulous mix of classical favourites with a twist, iconic pop and rock anthems, uplifting dance beats and original tracks from their debut album Crystal .\nThe dynamic duo will be joined on stage by special guests, adding even more excitement and surprises to this much-loved show!\nDescribed by BBC Radio as \"exciting, uplifting and beautiful\" , Red Hot Strings promise another sensational evening of musical magic, dazzling performances and unforgettable entertainment.\nEarly booking is strongly recommended. Don't miss their return!"
+  },
+  {
+   "id": 189919,
+   "name": "Dan Walsh - Walton Folk",
+   "url": "https://www.riverhousebarn.co.uk/events/189919",
+   "start_datetime": "2027-05-23 12:15:00",
+   "end_datetime": "2027-05-23 14:15:00",
+   "start_date": "Sunday May 23, 2027",
+   "start_time": "12:15 PM",
+   "timezone": "Europe/London",
+   "description": "<p><strong>Dan Walsh</strong> - top UK clawhammer banjo player, guitarist, singer and old friend of Walton Folk returns to the Barn stage for another round of virtuoso banjo-ing! (if there is such a word!)<br>His playing, emotive songwriting and infectious charm have seen him gather international acclaim. The <em>BBC Folk Award</em> nominee has playfully explored the full breadth of folk, breaking boundaries and winning new converts to the potential of the banjo - an instrument he has made his own - on multiple continents. Well known as solo artist, band member, in-demand session musician and star teacher, his new album returns to one of his first loves, American country music. In fact, Dan is making his most joyous, surprising and above all entertaining music yet.</p>",
+   "tags": [
+    "Folk",
+    "Music"
+   ],
+   "images": {
+    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6848763/conversions/lWR6Ji86KRy7cJaA-thumb.jpg"
+   },
+   "venue": {
+    "id": 13134,
+    "name": "Riverhouse Barn",
+    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
+    "postcode": "KT12 2PF",
+    "latitude": "51.39014400",
+    "longitude": "-0.42155900"
+   },
+   "status": "Published",
+   "is_on_sale": true,
+   "is_out_of_stock": false,
+   "is_cancelled": false,
+   "schedule_id": null,
+   "schedule_name": null,
+   "booking_url": "https://www.riverhousebarn.co.uk/events/189919",
+   "price_min": 16.0,
+   "price_max": 16.0,
+   "is_free": false,
+   "tickets": [
+    {
+     "name": "Standard",
+     "price": 16.0
+    },
+    {
+     "name": "Disabled",
+     "price": 16.0
+    }
+   ],
+   "image": "https://assets.nuwebgroup.com/public/media/production/6848763/conversions/lWR6Ji86KRy7cJaA-thumb.jpg",
+   "description_text": "Dan Walsh - top UK clawhammer banjo player, guitarist, singer and old friend of Walton Folk returns to the Barn stage for another round of virtuoso banjo-ing! (if there is such a word!)\nHis playing, emotive songwriting and infectious charm have seen him gather international acclaim. The BBC Folk Award nominee has playfully explored the full breadth of folk, breaking boundaries and winning new converts to the potential of the banjo - an instrument he has made his own - on multiple continents. Well known as solo artist, band member, in-demand session musician and star teacher, his new album returns to one of his first loves, American country music. In fact, Dan is making his most joyous, surprising and above all entertaining music yet."
   },
   {
    "id": 178629,

@@ -1,24 +1,36 @@
 {
- "generated_at": "2026-12-11T03:33:31+00:00",
+ "generated_at": "2026-12-12T03:36:10+00:00",
  "compared_with": "previous events-latest.json",
  "complete": true,
  "new": [
   {
-   "id": 189726,
-   "name": "Maiastra Concert - String Quartet with Florence Cooke",
-   "start_datetime": "2027-09-11 19:30:00",
+   "id": 190017,
+   "name": "Mock Tudor Comedy Club - January",
+   "start_datetime": "2027-01-15 20:00:00",
+   "change": "new"
+  },
+  {
+   "id": 190023,
+   "name": "Mock Tudor Comedy Club - February",
+   "start_datetime": "2027-02-19 20:00:00",
+   "change": "new"
+  },
+  {
+   "id": 189919,
+   "name": "Dan Walsh - Walton Folk",
+   "start_datetime": "2027-05-23 12:15:00",
    "change": "new"
   }
  ],
  "changed": [
   {
-   "id": 189647,
-   "name": "Maiastra Concert - String Quartet with Arisa Fujita",
-   "start_datetime": "2027-04-09 19:30:00",
+   "id": 184584,
+   "name": "Harbottle & Jonas - Walton Folk",
+   "start_datetime": "2027-04-04 12:15:00",
    "changes": {
     "name": {
-     "from": "Copy of Maiastra Concert - String Quartet with Arisa Fujita",
-     "to": "Maiastra Concert - String Quartet with Arisa Fujita"
+     "from": "Harbottle & Jonas",
+     "to": "Harbottle & Jonas - Walton Folk"
     }
    }
   }
