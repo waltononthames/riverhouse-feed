@@ -1,59 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T03:36:10+00:00",
+ "generated_at": "2026-12-13T03:32:36+00:00",
  "source": "https://www.riverhousebarn.co.uk/browse",
  "complete": true,
  "pages_read": 8,
- "event_count": 87,
+ "event_count": 86,
  "events": [
-  {
-   "id": 179644,
-   "name": "Riverhouse Christmas Cheer - A Special Fundraising Evening",
-   "url": "https://www.riverhousebarn.co.uk/events/179644",
-   "start_datetime": "2026-12-12 19:00:00",
-   "end_datetime": "2026-12-12 21:00:00",
-   "start_date": "Saturday December 12, 2026",
-   "start_time": "7:00 PM",
-   "timezone": "Europe/London",
-   "description": "<p>Our much-loved annual Christmas entertainment of words and music with an enchanting mix of new and familiar material capturing the joy, humour, fun and magic of Christmas.</p><p>With Riverhouse favourites &ndash; Carole Boyd, Martin Jenkins, David Rowan and Maddie Smith, Catherine Cayman, and Jon Miseldine.</p><p>A feast of delights and surprises with mulled wine and mince pie during the interval.</p><p>This is always sold out so please do book early to avoid disappointment.</p><p></p><p></p><p></p>",
-   "tags": [
-    "Music",
-    "Special Events"
-   ],
-   "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6059325/conversions/cFokKqt122NuQ2Nv-thumb.jpg"
-   },
-   "venue": {
-    "id": 13134,
-    "name": "Riverhouse Barn",
-    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
-    "postcode": "KT12 2PF",
-    "latitude": "51.39014400",
-    "longitude": "-0.42155900"
-   },
-   "status": "Published",
-   "is_on_sale": true,
-   "is_out_of_stock": false,
-   "is_cancelled": false,
-   "schedule_id": null,
-   "schedule_name": null,
-   "booking_url": "https://www.riverhousebarn.co.uk/events/179644",
-   "price_min": 22.0,
-   "price_max": 22.0,
-   "is_free": false,
-   "tickets": [
-    {
-     "name": "Standard",
-     "price": 22.0
-    },
-    {
-     "name": "Disabled",
-     "price": 22.0
-    }
-   ],
-   "image": "https://assets.nuwebgroup.com/public/media/production/6059325/conversions/cFokKqt122NuQ2Nv-thumb.jpg",
-   "description_text": "Our much-loved annual Christmas entertainment of words and music with an enchanting mix of new and familiar material capturing the joy, humour, fun and magic of Christmas.\nWith Riverhouse favourites – Carole Boyd, Martin Jenkins, David Rowan and Maddie Smith, Catherine Cayman, and Jon Miseldine.\nA feast of delights and surprises with mulled wine and mince pie during the interval.\nThis is always sold out so please do book early to avoid disappointment."
-  },
   {
    "id": 180219,
    "name": "Edgelarks - Walton Folk",
