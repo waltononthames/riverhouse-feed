@@ -1,59 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-13T03:32:36+00:00",
+ "generated_at": "2026-12-14T03:29:44+00:00",
  "source": "https://www.riverhousebarn.co.uk/browse",
  "complete": true,
  "pages_read": 8,
- "event_count": 86,
+ "event_count": 85,
  "events": [
-  {
-   "id": 180219,
-   "name": "Edgelarks - Walton Folk",
-   "url": "https://www.riverhousebarn.co.uk/events/180219",
-   "start_datetime": "2026-12-13 12:15:00",
-   "end_datetime": "2026-12-13 14:15:00",
-   "start_date": "Sunday December 13, 2026",
-   "start_time": "12:15 PM",
-   "timezone": "Europe/London",
-   "description": "<p>BBC Folk Award winners <strong>EDGELARKS </strong>(<em>Phillip Henry and Hannah Martin</em>) combine British folk roots with diverse influences from blues to Indian ragas. They have toured from Canada to South Africa, Australia to Japan. <br>Soulful songwriting, fiddle and banjo meets dobro virtuosity and party-starting beatbox harmonica, producing a sound like no other.</p><p><em>&ldquo;Virtuosity, intensity and charisma...Bravely original&rdquo; - </em><strong><em>The Guardian</em></strong></p><p><em>\"Extraordinary\" - </em><strong><em>BBC6 Music</em></strong></p><p></p>",
-   "tags": [
-    "Folk",
-    "Music"
-   ],
-   "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6126873/conversions/CxhhEdqvVDGbc6lP-thumb.jpg"
-   },
-   "venue": {
-    "id": 13134,
-    "name": "Riverhouse Barn",
-    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
-    "postcode": "KT12 2PF",
-    "latitude": "51.39014400",
-    "longitude": "-0.42155900"
-   },
-   "status": "Published",
-   "is_on_sale": true,
-   "is_out_of_stock": false,
-   "is_cancelled": false,
-   "schedule_id": null,
-   "schedule_name": null,
-   "booking_url": "https://www.riverhousebarn.co.uk/events/180219",
-   "price_min": 18.0,
-   "price_max": 18.0,
-   "is_free": false,
-   "tickets": [
-    {
-     "name": "Standard",
-     "price": 18.0
-    },
-    {
-     "name": "Disabled",
-     "price": 18.0
-    }
-   ],
-   "image": "https://assets.nuwebgroup.com/public/media/production/6126873/conversions/CxhhEdqvVDGbc6lP-thumb.jpg",
-   "description_text": "BBC Folk Award winners EDGELARKS ( Phillip Henry and Hannah Martin ) combine British folk roots with diverse influences from blues to Indian ragas. They have toured from Canada to South Africa, Australia to Japan.\nSoulful songwriting, fiddle and banjo meets dobro virtuosity and party-starting beatbox harmonica, producing a sound like no other.\n“Virtuosity, intensity and charisma...Bravely original” - The Guardian\n\"Extraordinary\" - BBC6 Music"
-  },
   {
    "id": 178606,
    "name": "Life Drawing Classes",
