@@ -1,8 +1,27 @@
 {
- "generated_at": "2026-12-14T03:29:44+00:00",
+ "generated_at": "2026-12-15T03:35:18+00:00",
  "compared_with": "previous events-latest.json",
  "complete": true,
- "new": [],
+ "new": [
+  {
+   "id": 190092,
+   "name": "Enamelling Beginners and Improvers Workshops",
+   "start_datetime": "2027-01-07 13:00:00",
+   "change": "new"
+  },
+  {
+   "id": 190093,
+   "name": "Woodcarvers Autumn term -  in the Toshiba Studio",
+   "start_datetime": "2027-01-09 10:00:00",
+   "change": "new"
+  },
+  {
+   "id": 190098,
+   "name": "The Colourists",
+   "start_datetime": "2027-03-03 10:00:00",
+   "change": "new"
+  }
+ ],
  "changed": [],
  "removed": []
 }

@@ -1,50 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T03:29:44+00:00",
+ "generated_at": "2026-12-15T03:35:18+00:00",
  "source": "https://www.riverhousebarn.co.uk/browse",
  "complete": true,
  "pages_read": 8,
- "event_count": 85,
+ "event_count": 87,
  "events": [
-  {
-   "id": 178606,
-   "name": "Life Drawing Classes",
-   "url": "https://www.riverhousebarn.co.uk/events/178606",
-   "start_datetime": "2026-12-14 18:30:00",
-   "end_datetime": "2026-12-14 20:30:00",
-   "start_date": "Monday December 14, 2026",
-   "start_time": "6:30 PM",
-   "timezone": "Europe/London",
-   "description": "<p><strong>Every Monday 6.30pm - 8.30pm</strong><br><br>Professional models posing each week supported by internationally trained artist Stephen Jones&nbsp;<a href=\"https://jonesstephenart.com/life-drawing\" rel=\"noopener noreferrer nofollow\" class=\"a\">Life Drawing (jonesstephenart.com)</a><br><br>Please book ahead by calling Stephen on 07565 908092 | &pound;25 each class or discounts for multiple bookings | Walk-ins subject to space<br><br><strong><em>Support, instruction and critique offered.</em></strong><br><br><u>YOU WILL NEED</u><br>1. Paper A1 size max.<br>2. Drawing board<br>3. Charcoal/chalk or any type of pencil or pen<br>4. Putty eraser or preferred. (No paint or liquid ink please)<br>5. Bring an easel (recommended)<br><br><strong><em>Open to all levels</em></strong></p>",
-   "tags": [
-    "Classes",
-    "Special Events"
-   ],
-   "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/5954577/conversions/UvqArrjbP90L4aPp-thumb.jpg"
-   },
-   "venue": {
-    "id": 13134,
-    "name": "Riverhouse Barn",
-    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
-    "postcode": "KT12 2PF",
-    "latitude": "51.39014400",
-    "longitude": "-0.42155900"
-   },
-   "status": "Published",
-   "is_on_sale": true,
-   "is_out_of_stock": false,
-   "is_cancelled": false,
-   "schedule_id": 9001,
-   "schedule_name": "Life Drawing Classes",
-   "booking_url": "https://www.riverhousebarn.co.uk/events/178606",
-   "price_min": null,
-   "price_max": null,
-   "is_free": false,
-   "tickets": null,
-   "image": "https://assets.nuwebgroup.com/public/media/production/5954577/conversions/UvqArrjbP90L4aPp-thumb.jpg",
-   "description_text": "Every Monday 6.30pm - 8.30pm\nProfessional models posing each week supported by internationally trained artist Stephen Jones Life Drawing (jonesstephenart.com)\nPlease book ahead by calling Stephen on 07565 908092 | £25 each class or discounts for multiple bookings | Walk-ins subject to space\nSupport, instruction and critique offered.\nYOU WILL NEED\n1. Paper A1 size max.\n2. Drawing board\n3. Charcoal/chalk or any type of pencil or pen\n4. Putty eraser or preferred. (No paint or liquid ink please)\n5. Bring an easel (recommended)\nOpen to all levels"
-  },
   {
    "id": 180497,
    "name": "Bell Farm Choir at Riverhouse Barn",
@@ -542,6 +503,44 @@
    "description_text": "A photographic journey of 14 years through the streets of Mumbai by Constantine\n'For more than a decade, I have roamed many Indian streets and markets. Unlike my fellow westerners, I fell in love with everything but the Taj, yoga retreats, or majestic Rajasthan. I left beautiful India to the tourists without imagination, for I find the beauty of India in the everydayness of city life. In its contradictions, I find the harsh realities of daily toil, the kindness, the cruelty, the endeavour, and the willingness to embrace tomorrow's unknowns, as a motive for overcoming today's struggles. Nothing stops me from venturing into the orchestrated chaos of India's city streets because that that is where life Is. So this is what I try to capture... We are like that only!’\nFor some, photography is a hobby. For others a profession. Some love the tech, some enjoy the outdoors. Others record stuff, like babies being born, and people getting married. Some document crime scenes and dissect the pixel to discover who did what to whom. Some do surveys... too many if you ask me.\nSome use it as a form of expression with artistic endeavours, I shoot people.\nIt feeds my Curiosity, and my Passion to see the world around me in a frame.\nTaking every day and giving it importance. It brings me a sense of Intimacy through the immersion into the lives of people and it is a vehicle of discovery and understanding without words.\nA street photograph is a conversation with a friend.\nOpen daily 10am-4pm\nFree admission"
   },
   {
+   "id": 190092,
+   "name": "Enamelling Beginners and Improvers Workshops",
+   "url": "https://www.riverhousebarn.co.uk/events/190092",
+   "start_datetime": "2027-01-07 13:00:00",
+   "end_datetime": "2027-01-07 16:00:00",
+   "start_date": "Thursday January 7, 2027",
+   "start_time": "1:00 PM",
+   "timezone": "Europe/London",
+   "description": "<p><strong>Enamel skills for beginners &amp; improvers</strong></p><p>Enamelling is heating powder or liquid glass onto copper metal shapes to create jewellery, keyring or pictures and much more. 3 week courses covering introductory and improvers enamelling skills. New students will learn the initial basics of enamelling. Returning students can improve their skills or explore a new technique.</p><p>To enrol or ask questions contact&nbsp;<a href=\"mailto:learn.enamel@gmail.com\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"a\">learn.enamel@gmail.com</a></p><p><strong>Thursday 1pm to 4pm</strong></p><p><strong>Cost: </strong>3 sessions x 3hrs &pound;88 6 sessions x 3hrs &pound;170 9 sessions x 3hrs &pound;255 12 sessions x 3 hours &pound;340 (works out under &pound;10 per hour). Loyalty discount also available to people attending all terms. </p><p>Contact&nbsp;<a href=\"mailto:learn.enamel@gmail.co.uk\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"a\">learn.enamel@gmail.co.uk</a>&nbsp;for details and availability&nbsp;</p><p>Cost includes RHB facilities, teaching, kiln &amp; tool usage. Copper metal and enamel material are paid for separately in class. Typical pendant cost &pound;5 to &pound;10 depending on materials used.Beginners skills cover: scraffito, masking, screens, sifting, brushing, colour layering &amp; design, finishing skills for creating smooth surface finish + bubbling or cracking issue resolution.Improvers skills covers: transparent/opaque colour layering and effects, wet process, 3 dimensional thin copper shim, wire work &amp; cloisonn&eacute;, small bowls and much more. &nbsp;&nbsp;You must be 18 or over and be prepared to adhere to safety procedures.&nbsp;No previous experience is needed.&nbsp;</p>",
+   "tags": [
+    "Classes"
+   ],
+   "images": {
+    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6884682/conversions/qwRhzu8SoY06BESk-thumb.jpg"
+   },
+   "venue": {
+    "id": 13134,
+    "name": "Riverhouse Barn",
+    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
+    "postcode": "KT12 2PF",
+    "latitude": "51.39014400",
+    "longitude": "-0.42155900"
+   },
+   "status": "Published",
+   "is_on_sale": true,
+   "is_out_of_stock": false,
+   "is_cancelled": false,
+   "schedule_id": null,
+   "schedule_name": null,
+   "booking_url": "https://www.riverhousebarn.co.uk/events/190092",
+   "price_min": null,
+   "price_max": null,
+   "is_free": false,
+   "tickets": null,
+   "image": "https://assets.nuwebgroup.com/public/media/production/6884682/conversions/qwRhzu8SoY06BESk-thumb.jpg",
+   "description_text": "Enamel skills for beginners & improvers\nEnamelling is heating powder or liquid glass onto copper metal shapes to create jewellery, keyring or pictures and much more. 3 week courses covering introductory and improvers enamelling skills. New students will learn the initial basics of enamelling. Returning students can improve their skills or explore a new technique.\nTo enrol or ask questions contact learn.enamel@gmail.com\nThursday 1pm to 4pm\nCost: 3 sessions x 3hrs £88 6 sessions x 3hrs £170 9 sessions x 3hrs £255 12 sessions x 3 hours £340 (works out under £10 per hour). Loyalty discount also available to people attending all terms.\nContact learn.enamel@gmail.co.uk for details and availability\nCost includes RHB facilities, teaching, kiln & tool usage. Copper metal and enamel material are paid for separately in class. Typical pendant cost £5 to £10 depending on materials used.Beginners skills cover: scraffito, masking, screens, sifting, brushing, colour layering & design, finishing skills for creating smooth surface finish + bubbling or cracking issue resolution.Improvers skills covers: transparent/opaque colour layering and effects, wet process, 3 dimensional thin copper shim, wire work & cloisonné, small bowls and much more. You must be 18 or over and be prepared to adhere to safety procedures. No previous experience is needed."
+  },
+  {
    "id": 185225,
    "name": "Mixed Media Art Class - Spring term 2027",
    "url": "https://www.riverhousebarn.co.uk/events/185225",
@@ -583,6 +582,44 @@
    ],
    "image": "https://assets.nuwebgroup.com/public/media/production/6614607/conversions/Q3iAWSRwp2AYEqCI-thumb.jpg",
    "description_text": "Please note that this class is back to a 10 week format as it will be starting 8 Jan. See full dates below.\nLet’s release that inner creative energy!\nOur mixed media art class is open to all levels of experience and will encourage you to experiment with various art techniques and mediums. A relaxed and friendly course that focus’s on working in different mediums, watercolour, pastels, acrylics, alcohol inks, oils, as well as pencil and charcoal drawings. Some work will be observational and some will be looking at other artists’ styles.\nCourse plan provided at the beginning of each term.\nBasic materials only provided. Janet will bring a selection of paints for you to try before you buy for yourself. She will also bring relevant paper for people to purchase if they don’t have any.\nCost: £120 for ten weeks Starts 8 January.\nDates are : 8, 15, 22, 29 Jan 5,12, Feb\n19 Feb half term\n26 Feb, 5, 12 , 19 March\nwww.janetmcdonagh.co.uk\nEducational Course Refund Policy\nWe will process refund requests as follows:\nIf the request is made more than eight weeks before the course starts, a full refund will be returned, net of online booking charges, if any.\nIf the request is made less than eight weeks and more than one week before the course starts, a full refund, net of online booking charges, if any and minus a £25 administration fee will be returned.\nNo refunds will be made if you withdraw from a course less than seven days before the commencement date of the course.\nOnce a course has begun, we will only consider granting refund requests in exceptional circumstances and any such refunds will be at the discretion of Riverhouse."
+  },
+  {
+   "id": 190093,
+   "name": "Woodcarvers Autumn term -  in the Toshiba Studio",
+   "url": "https://www.riverhousebarn.co.uk/events/190093",
+   "start_datetime": "2027-01-09 10:00:00",
+   "end_datetime": "2027-01-09 12:30:00",
+   "start_date": "Saturday January 9, 2027",
+   "start_time": "10:00 AM",
+   "timezone": "Europe/London",
+   "description": "<p>Join our friendly, informal&nbsp;group of woodcarvers where we don't have a tutor so we all 'chip' in to help each other.&nbsp; You can attempt any project you wish - the only limitation are the tools we have, size of wood and your imagination!<br><br>Some wood is available but it would be better if you brought your own.&nbsp; Lime is an excellent wood to carve but an old post can be just as good.&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br><br><em>&pound;8 per session&nbsp;- tools available but feel free to bring your own.</em>&nbsp;<strong><br></strong></p><p><strong><u>Spring TERM DATES 202</u></strong></p><p>Saturday 9 Jan | 23 Jan | 6 Feb | 20 Feb | 6 March | 20 March (fortnightly during term time)<br></p>",
+   "tags": [
+    "Classes"
+   ],
+   "images": {
+    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6884703/conversions/gkDhCMS8lqhBmzHi-thumb.jpg"
+   },
+   "venue": {
+    "id": 13134,
+    "name": "Riverhouse Barn",
+    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
+    "postcode": "KT12 2PF",
+    "latitude": "51.39014400",
+    "longitude": "-0.42155900"
+   },
+   "status": "Published",
+   "is_on_sale": true,
+   "is_out_of_stock": false,
+   "is_cancelled": false,
+   "schedule_id": null,
+   "schedule_name": null,
+   "booking_url": "https://www.riverhousebarn.co.uk/events/190093",
+   "price_min": null,
+   "price_max": null,
+   "is_free": false,
+   "tickets": null,
+   "image": "https://assets.nuwebgroup.com/public/media/production/6884703/conversions/gkDhCMS8lqhBmzHi-thumb.jpg",
+   "description_text": "Join our friendly, informal group of woodcarvers where we don't have a tutor so we all 'chip' in to help each other. You can attempt any project you wish - the only limitation are the tools we have, size of wood and your imagination!\nSome wood is available but it would be better if you brought your own. Lime is an excellent wood to carve but an old post can be just as good.\n£8 per session - tools available but feel free to bring your own.\nSpring TERM DATES 202\nSaturday 9 Jan | 23 Jan | 6 Feb | 20 Feb | 6 March | 20 March (fortnightly during term time)"
   },
   {
    "id": 184580,
@@ -1430,7 +1467,7 @@
    "start_date": "Wednesday January 27, 2027",
    "start_time": "10:00 AM",
    "timezone": "Europe/London",
-   "description": "<p><strong>Full Bloom: Plants and Pollinators in Elmbridge</strong></p><p>Elmbridge Museum returns to the Robert Phillips Gallery with a special curation exploring Victorian Elmbridge through the lens of plants and pollinators.<br>Featuring everyday artefacts, wardrobe pieces, delicate handbags, and botanical works from the museum's collection, the exhibition traces how flora and the creatures that sustain it shaped domestic life, fashion, and local craft.</p><p>Alongside historical pieces, <strong><em>Full Bloom</em></strong><em> </em>presents new works by local schoolchildren inspired by original botanical watercolours, including studies by Ethel Harting, carrying threads from Elmbridge's past into the living present and future.</p><p>Open daily, admission is free.</p><p></p>",
+   "description": "<p><strong>Full Bloom: Plants and Pollinators in Elmbridge</strong></p><p>Elmbridge Museum returns to the Robert Phillips Gallery with a special exhibition that looks at the Museum&rsquo;s collection through the lens of plants and pollinators.&nbsp;&nbsp;</p><p>The display brings together everyday artefacts, wardrobe pieces, tiles from nearby Oatlands Palace and botanical works to celebrate the ongoing influence of flora, and the creatures that sustain it, on creativity and human expression.&nbsp;&nbsp;</p><p>Alongside historical pieces, <em>Full Bloom</em> presents new works by schoolchildren from St Andrew&rsquo;s C of E Primary School, Cobham.&nbsp;&nbsp;The exhibition also features a soundscape of natural sounds, co-created by composer Helen Anahita Wilson and residents in Esher during two Wellbeing Walk sessions.&nbsp;&nbsp;&nbsp;</p><p>Free entry</p><p>Open daily</p>",
    "tags": [
     "Gallery",
     "Kids",
@@ -1460,7 +1497,7 @@
    "is_free": false,
    "tickets": null,
    "image": "https://assets.nuwebgroup.com/public/media/production/6789715/conversions/bp93ck7OaTEPlS4X-thumb.jpg",
-   "description_text": "Full Bloom: Plants and Pollinators in Elmbridge\nElmbridge Museum returns to the Robert Phillips Gallery with a special curation exploring Victorian Elmbridge through the lens of plants and pollinators.\nFeaturing everyday artefacts, wardrobe pieces, delicate handbags, and botanical works from the museum's collection, the exhibition traces how flora and the creatures that sustain it shaped domestic life, fashion, and local craft.\nAlongside historical pieces, Full Bloom presents new works by local schoolchildren inspired by original botanical watercolours, including studies by Ethel Harting, carrying threads from Elmbridge's past into the living present and future.\nOpen daily, admission is free."
+   "description_text": "Full Bloom: Plants and Pollinators in Elmbridge\nElmbridge Museum returns to the Robert Phillips Gallery with a special exhibition that looks at the Museum’s collection through the lens of plants and pollinators.\nThe display brings together everyday artefacts, wardrobe pieces, tiles from nearby Oatlands Palace and botanical works to celebrate the ongoing influence of flora, and the creatures that sustain it, on creativity and human expression.\nAlongside historical pieces, Full Bloom presents new works by schoolchildren from St Andrew’s C of E Primary School, Cobham. The exhibition also features a soundscape of natural sounds, co-created by composer Helen Anahita Wilson and residents in Esher during two Wellbeing Walk sessions.\nFree entry\nOpen daily"
   },
   {
    "id": 178613,
@@ -1657,7 +1694,7 @@
    "start_date": "Friday February 12, 2027",
    "start_time": "7:00 PM",
    "timezone": "Europe/London",
-   "description": "<p>Tim's History Talk - <strong><em>Caligula: Tyranny and Debauchery in Ancient Rome</em></strong></p><p><em>&ldquo;If only all Rome had but one neck&rdquo;</em></p><p>Madman or misunderstood? The name of the famously insane emperor Caligula has become a synonym for tyrant. But what can we say for sure about Romes most erratic ruler? Was he truly the sadistic autocrat that he has been remembered as? Did he really make his horse a consul? Was he truly nothing more than a mad tyrant? Or is there more to this emperor than meets the eye?</p><p></p>",
+   "description": "<p>Tim's History Talk - <strong><em>Caligula: Tyranny and Debauchery in Ancient Rome</em></strong></p><p><em>&ldquo;If only all Rome had but one neck&rdquo;</em></p><p>Madman or misunderstood? The name of the famously insane emperor Caligula has become a synonym for tyrant. But what can we say for sure about Romes most erratic ruler? Was he truly the sadistic autocrat that he has been remembered as? Did he really make his horse a consul? Was he truly nothing more than a mad tyrant? Or is there more to this emperor than meets the eye?</p><p><em>Content note: This talk covers mature themes, including historical violence and sexuality.</em></p><p></p>",
    "tags": [
     "Special Events",
     "Talks"
@@ -1694,7 +1731,7 @@
     }
    ],
    "image": "https://assets.nuwebgroup.com/public/media/production/6646939/conversions/PMq4gqvyljuwnT2V-thumb.jpg",
-   "description_text": "Tim's History Talk - Caligula: Tyranny and Debauchery in Ancient Rome\n“If only all Rome had but one neck”\nMadman or misunderstood? The name of the famously insane emperor Caligula has become a synonym for tyrant. But what can we say for sure about Romes most erratic ruler? Was he truly the sadistic autocrat that he has been remembered as? Did he really make his horse a consul? Was he truly nothing more than a mad tyrant? Or is there more to this emperor than meets the eye?"
+   "description_text": "Tim's History Talk - Caligula: Tyranny and Debauchery in Ancient Rome\n“If only all Rome had but one neck”\nMadman or misunderstood? The name of the famously insane emperor Caligula has become a synonym for tyrant. But what can we say for sure about Romes most erratic ruler? Was he truly the sadistic autocrat that he has been remembered as? Did he really make his horse a consul? Was he truly nothing more than a mad tyrant? Or is there more to this emperor than meets the eye?\nContent note: This talk covers mature themes, including historical violence and sexuality."
   },
   {
    "id": 184586,
@@ -2085,6 +2122,42 @@
    "tickets": null,
    "image": "https://assets.nuwebgroup.com/public/media/production/5954610/conversions/UvqArrjbP90L4aPp-thumb.jpg",
    "description_text": "Every Monday 6.30pm - 8.30pm\nProfessional models posing each week supported by internationally trained artist Stephen Jones Life Drawing (jonesstephenart.com)\nPlease book ahead by calling Stephen on 07565 908092 | £25 each class or discounts for multiple bookings | Walk-ins subject to space\nSupport, instruction and critique offered.\nYOU WILL NEED\n1. Paper A1 size max.\n2. Drawing board\n3. Charcoal/chalk or any type of pencil or pen\n4. Putty eraser or preferred. (No paint or liquid ink please)\n5. Bring an easel (recommended)\nOpen to all levels"
+  },
+  {
+   "id": 190098,
+   "name": "The Colourists",
+   "url": "https://www.riverhousebarn.co.uk/events/190098",
+   "start_datetime": "2027-03-03 10:00:00",
+   "end_datetime": "2027-03-07 16:00:00",
+   "start_date": "Wednesday March 3, 2027",
+   "start_time": "10:00 AM",
+   "timezone": "Europe/London",
+   "description": "<p>Step into five days of bold pigment, expressive brushwork, and contemporary visual storytelling at the Gallery, as <strong>The Colourists </strong>return to the Gallery, running <strong>3&ndash;7 March 2027</strong>. </p><p>Bringing together dynamic painters and colour driven works from across the region, the exhibition celebrates colour and how hue, contrast, and texture shape mood and space.</p><p></p>",
+   "tags": [],
+   "images": {
+    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6884798/conversions/nIR9wmiIbg1ibfeg-thumb.jpg"
+   },
+   "venue": {
+    "id": 13135,
+    "name": "Robert Phillips Gallery",
+    "address_full": "Robert Phillips Gallery, Riverhouse Arts Centre, Manor Road, Surrey, KT12 2PF",
+    "postcode": "KT12 2PF",
+    "latitude": "51.38957500",
+    "longitude": "-0.42205000"
+   },
+   "status": "Published",
+   "is_on_sale": true,
+   "is_out_of_stock": false,
+   "is_cancelled": false,
+   "schedule_id": null,
+   "schedule_name": null,
+   "booking_url": "https://www.riverhousebarn.co.uk/events/190098",
+   "price_min": null,
+   "price_max": null,
+   "is_free": false,
+   "tickets": null,
+   "image": "https://assets.nuwebgroup.com/public/media/production/6884798/conversions/nIR9wmiIbg1ibfeg-thumb.jpg",
+   "description_text": "Step into five days of bold pigment, expressive brushwork, and contemporary visual storytelling at the Gallery, as The Colourists return to the Gallery, running 3–7 March 2027 .\nBringing together dynamic painters and colour driven works from across the region, the exhibition celebrates colour and how hue, contrast, and texture shape mood and space."
   },
   {
    "id": 181719,
