@@ -1,353 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T03:35:18+00:00",
+ "generated_at": "2026-12-26T03:34:00+00:00",
  "source": "https://www.riverhousebarn.co.uk/browse",
  "complete": true,
- "pages_read": 8,
- "event_count": 87,
+ "pages_read": 7,
+ "event_count": 81,
  "events": [
-  {
-   "id": 180497,
-   "name": "Bell Farm Choir at Riverhouse Barn",
-   "url": "https://www.riverhousebarn.co.uk/events/180497",
-   "start_datetime": "2026-12-16 10:30:00",
-   "end_datetime": "2026-12-16 12:30:00",
-   "start_date": "Wednesday December 16, 2026",
-   "start_time": "10:30 AM",
-   "timezone": "Europe/London",
-   "description": "<p>Join us for a heart warming morning as Bell Farm school choir fills Riverhouse Barn with festive carols and beautifully recited poetry. Expect joyful voices, seasonal favourites, and the spirit of the holidays.</p><p>This special occasion is perfect for families, friends, and anyone who loves the magic of community celebration. </p><p>Admission is free, and all are welcome to share in the festive cheer.</p><p></p>",
-   "tags": [
-    "Choir",
-    "Family",
-    "Kids",
-    "Special Events"
-   ],
-   "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6144456/conversions/yMuVJVC5dH4WDxN7-thumb.jpg"
-   },
-   "venue": {
-    "id": 13134,
-    "name": "Riverhouse Barn",
-    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
-    "postcode": "KT12 2PF",
-    "latitude": "51.39014400",
-    "longitude": "-0.42155900"
-   },
-   "status": "Published",
-   "is_on_sale": true,
-   "is_out_of_stock": false,
-   "is_cancelled": false,
-   "schedule_id": null,
-   "schedule_name": null,
-   "booking_url": "https://www.riverhousebarn.co.uk/events/180497",
-   "price_min": null,
-   "price_max": null,
-   "is_free": false,
-   "tickets": null,
-   "image": "https://assets.nuwebgroup.com/public/media/production/6144456/conversions/yMuVJVC5dH4WDxN7-thumb.jpg",
-   "description_text": "Join us for a heart warming morning as Bell Farm school choir fills Riverhouse Barn with festive carols and beautifully recited poetry. Expect joyful voices, seasonal favourites, and the spirit of the holidays.\nThis special occasion is perfect for families, friends, and anyone who loves the magic of community celebration.\nAdmission is free, and all are welcome to share in the festive cheer."
-  },
-  {
-   "id": 180967,
-   "name": "Simply at Christmas (a Celebration of the Great American Songbook and the Stories Behind Them)",
-   "url": "https://www.riverhousebarn.co.uk/events/180967",
-   "start_datetime": "2026-12-18 19:30:00",
-   "end_datetime": "2026-12-18 21:30:00",
-   "start_date": "Friday December 18, 2026",
-   "start_time": "7:30 PM",
-   "timezone": "Europe/London",
-   "description": "<p>Join <strong>Oliver Darley</strong> and <strong>Chad LeLong</strong> (the team that brought you Simply Bowie, Simply George Michael and Simply Freddie), for an intimate evening of timeless songs from the <strong>Great American Songbook</strong>, brought to life with nothing more than voice, piano and a shared love of great music.&nbsp;<br>Described by Tony Bennett as \"<em>America&rsquo;s classical music</em>&rdquo;, we roam from the wit and sophistication of <em>Cole Porter</em> to the romance of <em>Gershwin, Berlin</em> and <em>Rodgers &amp; Hart</em>. Enduring classics, such as <em>&lsquo;Moon River&rsquo;, &lsquo;Summertime&rsquo;</em> and <em>&lsquo;White Christmas&rsquo;</em> are given fresh, personal interpretations. <br>Expect beautiful melodies, sparkling lyrics, swinging rhythms and extraordinary back stories that still resonate today. Stripped back to their essence, these timeless little moments in musical history reveal just why they have captivated audiences for generations. A warm, elegant and seasonal celebration of some of the greatest songs ever written.</p><p></p>",
-   "tags": [
-    "Jazz",
-    "Music"
-   ],
-   "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6182472/conversions/GvZxyK2bi19C4yFX-thumb.jpg"
-   },
-   "venue": {
-    "id": 13134,
-    "name": "Riverhouse Barn",
-    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
-    "postcode": "KT12 2PF",
-    "latitude": "51.39014400",
-    "longitude": "-0.42155900"
-   },
-   "status": "Published",
-   "is_on_sale": true,
-   "is_out_of_stock": false,
-   "is_cancelled": false,
-   "schedule_id": null,
-   "schedule_name": null,
-   "booking_url": "https://www.riverhousebarn.co.uk/events/180967",
-   "price_min": 16.0,
-   "price_max": 16.0,
-   "is_free": false,
-   "tickets": [
-    {
-     "name": "Standard",
-     "price": 16.0
-    },
-    {
-     "name": "Disabled",
-     "price": 16.0
-    }
-   ],
-   "image": "https://assets.nuwebgroup.com/public/media/production/6182472/conversions/GvZxyK2bi19C4yFX-thumb.jpg",
-   "description_text": "Join Oliver Darley and Chad LeLong (the team that brought you Simply Bowie, Simply George Michael and Simply Freddie), for an intimate evening of timeless songs from the Great American Songbook , brought to life with nothing more than voice, piano and a shared love of great music.\nDescribed by Tony Bennett as \" America’s classical music ”, we roam from the wit and sophistication of Cole Porter to the romance of Gershwin, Berlin and Rodgers & Hart . Enduring classics, such as ‘Moon River’, ‘Summertime’ and ‘White Christmas’ are given fresh, personal interpretations.\nExpect beautiful melodies, sparkling lyrics, swinging rhythms and extraordinary back stories that still resonate today. Stripped back to their essence, these timeless little moments in musical history reveal just why they have captivated audiences for generations. A warm, elegant and seasonal celebration of some of the greatest songs ever written."
-  },
-  {
-   "id": 180464,
-   "name": "Tim's History Talk- From Saturnalia to Santa: The Pagan Roots of Christmas",
-   "url": "https://www.riverhousebarn.co.uk/events/180464",
-   "start_datetime": "2026-12-19 19:30:00",
-   "end_datetime": "2026-12-19 20:30:00",
-   "start_date": "Saturday December 19, 2026",
-   "start_time": "7:30 PM",
-   "timezone": "Europe/London",
-   "description": "<p>Tim's History Talk-  <strong><em>From Saturnalia to Santa: The Pagan Roots of Christmas</em></strong>. </p><p>From gift-giving and pine trees to Santa Claus and reindeer, Christmas is one of the most ubiquitously celebrated holidays on earth. And yet its origins and its millennia-long journey to become the holiday season we know today may surprise you. To learn more about how Indian bull deities, Roman decadence and Christian controversies shaped the holiday of Christmas, join Tim Hazell, Riverhouse&rsquo;s Historian in Residence,  and unwrap the ancient history behind the festive season!&nbsp;&nbsp;</p><p></p>",
-   "tags": [
-    "Special Events",
-    "Talks"
-   ],
-   "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6143365/conversions/kkNDrvVBCMi3pnHd-thumb.jpg"
-   },
-   "venue": {
-    "id": 13134,
-    "name": "Riverhouse Barn",
-    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
-    "postcode": "KT12 2PF",
-    "latitude": "51.39014400",
-    "longitude": "-0.42155900"
-   },
-   "status": "Published",
-   "is_on_sale": true,
-   "is_out_of_stock": false,
-   "is_cancelled": false,
-   "schedule_id": null,
-   "schedule_name": null,
-   "booking_url": "https://www.riverhousebarn.co.uk/events/180464",
-   "price_min": 10.0,
-   "price_max": 10.0,
-   "is_free": false,
-   "tickets": [
-    {
-     "name": "Standard",
-     "price": 10.0
-    },
-    {
-     "name": "Disabled",
-     "price": 10.0
-    }
-   ],
-   "image": "https://assets.nuwebgroup.com/public/media/production/6143365/conversions/kkNDrvVBCMi3pnHd-thumb.jpg",
-   "description_text": "Tim's History Talk- From Saturnalia to Santa: The Pagan Roots of Christmas .\nFrom gift-giving and pine trees to Santa Claus and reindeer, Christmas is one of the most ubiquitously celebrated holidays on earth. And yet its origins and its millennia-long journey to become the holiday season we know today may surprise you. To learn more about how Indian bull deities, Roman decadence and Christian controversies shaped the holiday of Christmas, join Tim Hazell, Riverhouse’s Historian in Residence, and unwrap the ancient history behind the festive season!"
-  },
-  {
-   "id": 184077,
-   "name": "The Snowman and Festive Family Favourites  - A Harmony's Music Club Christmas Concert",
-   "url": "https://www.riverhousebarn.co.uk/events/184077",
-   "start_datetime": "2026-12-20 11:00:00",
-   "end_datetime": "2026-12-20 12:30:00",
-   "start_date": "Sunday December 20, 2026",
-   "start_time": "11:00 AM",
-   "timezone": "Europe/London",
-   "description": "<p><strong>Back by popular demand!</strong></p><p>Join us for a heart-warming festive concert featuring a live performance of&nbsp;<em>The Snowman</em>. This enchanting story will be brought to life by popular children&rsquo;s narrator&nbsp;<strong>Alexander Campbell</strong>, together with&nbsp;<strong>violin, cello, piano</strong>.</p><p>In the second half, we will fill the barn with beautiful Christmas music &mdash; including&nbsp;<em>In the Bleak Midwinter</em>,&nbsp;<em>O Holy Night</em>, and favourite family carols and songs for everyone to enjoy and join in.</p><p>A magical afternoon of storytelling and song &mdash; perfect for all ages to celebrate the Christmas season in style!</p><p>Book early as this concert was an instant sell-out last year.</p><p>Performers: </p><p>Narrator: Alexander Campbell<br>Soloist: Iris Turnbull<br>Violinist: Hannah Saucedo&nbsp;<br>Cellist: Rebecca Hepplewhite<br>Pianist: Caroline Page</p><p>Soprano Soloist: Hannah&nbsp;</p><p>Suitable for the whole family from 2 to 102+</p>",
-   "tags": [
-    "Family",
-    "Kids",
-    "Music"
-   ],
-   "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6495700/conversions/xKTCjXjj5weu2fKY-thumb.jpg"
-   },
-   "venue": {
-    "id": 13134,
-    "name": "Riverhouse Barn",
-    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
-    "postcode": "KT12 2PF",
-    "latitude": "51.39014400",
-    "longitude": "-0.42155900"
-   },
-   "status": "Published",
-   "is_on_sale": true,
-   "is_out_of_stock": false,
-   "is_cancelled": false,
-   "schedule_id": 10233,
-   "schedule_name": "The Snowman and Festive Family Favourites  - A Harmony's Music Club Christmas Concert",
-   "booking_url": "https://www.riverhousebarn.co.uk/events/184077",
-   "price_min": 0.0,
-   "price_max": 16.0,
-   "is_free": false,
-   "tickets": [
-    {
-     "name": "Adult",
-     "price": 16.0
-    },
-    {
-     "name": "Child (Ages 2 to 12)",
-     "price": 12.0
-    },
-    {
-     "name": "Disabled",
-     "price": 16.0
-    },
-    {
-     "name": "Under 2 goes free",
-     "price": 0.0
-    }
-   ],
-   "image": "https://assets.nuwebgroup.com/public/media/production/6495700/conversions/xKTCjXjj5weu2fKY-thumb.jpg",
-   "description_text": "Back by popular demand!\nJoin us for a heart-warming festive concert featuring a live performance of The Snowman . This enchanting story will be brought to life by popular children’s narrator Alexander Campbell , together with violin, cello, piano .\nIn the second half, we will fill the barn with beautiful Christmas music — including In the Bleak Midwinter , O Holy Night , and favourite family carols and songs for everyone to enjoy and join in.\nA magical afternoon of storytelling and song — perfect for all ages to celebrate the Christmas season in style!\nBook early as this concert was an instant sell-out last year.\nPerformers:\nNarrator: Alexander Campbell\nSoloist: Iris Turnbull\nViolinist: Hannah Saucedo\nCellist: Rebecca Hepplewhite\nPianist: Caroline Page\nSoprano Soloist: Hannah\nSuitable for the whole family from 2 to 102+"
-  },
-  {
-   "id": 179714,
-   "name": "The Snowman and Festive Family Favourites  - A Harmony's Music Club Christmas Concert",
-   "url": "https://www.riverhousebarn.co.uk/events/179714",
-   "start_datetime": "2026-12-20 14:00:00",
-   "end_datetime": "2026-12-20 15:30:00",
-   "start_date": "Sunday December 20, 2026",
-   "start_time": "2:00 PM",
-   "timezone": "Europe/London",
-   "description": "<p><strong>Back by popular demand!</strong></p><p>Join us for a heart-warming festive concert featuring a live performance of&nbsp;<em>The Snowman</em>. This enchanting story will be brought to life by popular children&rsquo;s narrator&nbsp;<strong>Alexander Campbell</strong>, together with&nbsp;<strong>violin, cello, piano</strong>.</p><p>In the second half, we will fill the barn with beautiful Christmas music &mdash; including&nbsp;<em>In the Bleak Midwinter</em>,&nbsp;<em>O Holy Night</em>, and favourite family carols and songs for everyone to enjoy and join in.</p><p>A magical afternoon of storytelling and song &mdash; perfect for all ages to celebrate the Christmas season in style!</p><p>Book early as this concert was an instant sell-out last year.</p><p>Performers: </p><p>Narrator: Alexander Campbell<br>Soloist: Iris Turnbull<br>Violinist: Hannah Saucedo&nbsp;<br>Cellist: Rebecca Hepplewhite<br>Pianist: Caroline Page</p><p>Soprano Soloist: Hannah&nbsp;</p><p>Suitable for the whole family from 2 to 102+</p>",
-   "tags": [
-    "Family",
-    "Kids",
-    "Music"
-   ],
-   "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6069924/conversions/xKTCjXjj5weu2fKY-thumb.jpg"
-   },
-   "venue": {
-    "id": 13134,
-    "name": "Riverhouse Barn",
-    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
-    "postcode": "KT12 2PF",
-    "latitude": "51.39014400",
-    "longitude": "-0.42155900"
-   },
-   "status": "Published",
-   "is_on_sale": true,
-   "is_out_of_stock": false,
-   "is_cancelled": false,
-   "schedule_id": 10233,
-   "schedule_name": "The Snowman and Festive Family Favourites  - A Harmony's Music Club Christmas Concert",
-   "booking_url": "https://www.riverhousebarn.co.uk/events/179714",
-   "price_min": 0.0,
-   "price_max": 16.0,
-   "is_free": false,
-   "tickets": [
-    {
-     "name": "Adult",
-     "price": 16.0
-    },
-    {
-     "name": "Child (Ages 2 to 12)",
-     "price": 12.0
-    },
-    {
-     "name": "Disabled",
-     "price": 16.0
-    },
-    {
-     "name": "Under 2 goes free",
-     "price": 0.0
-    }
-   ],
-   "image": "https://assets.nuwebgroup.com/public/media/production/6069924/conversions/xKTCjXjj5weu2fKY-thumb.jpg",
-   "description_text": "Back by popular demand!\nJoin us for a heart-warming festive concert featuring a live performance of The Snowman . This enchanting story will be brought to life by popular children’s narrator Alexander Campbell , together with violin, cello, piano .\nIn the second half, we will fill the barn with beautiful Christmas music — including In the Bleak Midwinter , O Holy Night , and favourite family carols and songs for everyone to enjoy and join in.\nA magical afternoon of storytelling and song — perfect for all ages to celebrate the Christmas season in style!\nBook early as this concert was an instant sell-out last year.\nPerformers:\nNarrator: Alexander Campbell\nSoloist: Iris Turnbull\nViolinist: Hannah Saucedo\nCellist: Rebecca Hepplewhite\nPianist: Caroline Page\nSoprano Soloist: Hannah\nSuitable for the whole family from 2 to 102+"
-  },
-  {
-   "id": 172378,
-   "name": "Ghost Stories For Christmas by Edwyrdian Tales",
-   "url": "https://www.riverhousebarn.co.uk/events/172378",
-   "start_datetime": "2026-12-21 19:30:00",
-   "end_datetime": "2026-12-21 21:30:00",
-   "start_date": "Monday December 21, 2026",
-   "start_time": "7:30 PM",
-   "timezone": "Europe/London",
-   "description": "<p>Join Edwyrdian Tales beside the glittering lights of the Christmas Tree for three haunting ghost stories of the season!</p><p>This year our night of festive spirits features terrors from classic authors of the age..... <em>'Lucky's Grove'</em> by <strong>H.R. Wakefield</strong>, <em>'The Wendigo'</em> by <strong>Algernon Blackwood</strong> and <em>'The Elder Son'</em>, an original tale from the pen of our storyteller..</p><p><em>\"A standout is Matthew Wood... My enthralled friend and I found ourselves grinning from ear to ear...\" - </em>The Guardian - from The key of Dreams</p>",
-   "tags": [
-    "Theatre"
-   ],
-   "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/5507660/conversions/h226dJp5bJcpJ8b8-thumb.jpg"
-   },
-   "venue": {
-    "id": 13134,
-    "name": "Riverhouse Barn",
-    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
-    "postcode": "KT12 2PF",
-    "latitude": "51.39014400",
-    "longitude": "-0.42155900"
-   },
-   "status": "Published",
-   "is_on_sale": true,
-   "is_out_of_stock": false,
-   "is_cancelled": false,
-   "schedule_id": null,
-   "schedule_name": null,
-   "booking_url": "https://www.riverhousebarn.co.uk/events/172378",
-   "price_min": 17.0,
-   "price_max": 17.0,
-   "is_free": false,
-   "tickets": [
-    {
-     "name": "Standard",
-     "price": 17.0
-    },
-    {
-     "name": "Disabled",
-     "price": 17.0
-    }
-   ],
-   "image": "https://assets.nuwebgroup.com/public/media/production/5507660/conversions/h226dJp5bJcpJ8b8-thumb.jpg",
-   "description_text": "Join Edwyrdian Tales beside the glittering lights of the Christmas Tree for three haunting ghost stories of the season!\nThis year our night of festive spirits features terrors from classic authors of the age..... 'Lucky's Grove' by H.R. Wakefield , 'The Wendigo' by Algernon Blackwood and 'The Elder Son' , an original tale from the pen of our storyteller..\n\"A standout is Matthew Wood... My enthralled friend and I found ourselves grinning from ear to ear...\" - The Guardian - from The key of Dreams"
-  },
-  {
-   "id": 180474,
-   "name": "RC Sherriff Trust - Sherriff Talk and Silver Screen - December",
-   "url": "https://www.riverhousebarn.co.uk/events/180474",
-   "start_datetime": "2026-12-22 11:30:00",
-   "end_datetime": "2026-12-22 15:30:00",
-   "start_date": "Tuesday December 22, 2026",
-   "start_time": "11:30 AM",
-   "timezone": "Europe/London",
-   "description": "<p><strong>Sherriff Talk - The Christmas Schedule: A Celebration of Great British Festive TV</strong></p><p>From time-travelling adventures to classic comic duos, Royal speeches to soap opera divorces and a Peckham Batman and Robin to chilling ghost stories, Christmas TV was a time for all the family to gather and enjoy some of the best entertainment British TV had to offer. This Talk celebrates the golden age of Festive viewing.</p><p></p><p><strong>Silver Screen - Mary Poppins: </strong>&nbsp;PG &#8231; 1964 &#8231; Family/Musical &#8231; 2h 19m</p><p>Some films are so associated with Christmas that they are as much part of the Festive season as turkey, tinsel and mince-pies...even if they have nothing to do with snow, presents or Santa Claus! Some come and join Julie Andrews, the most famous Nanny in cinema, as we celebrate Christmas by feeding birds, flying kites and taking our medicine with a spoonful of sugar.</p><p><strong>This film launches a series of Julie Andrews films that will be screened in 2027 as part of The R C Sherriff Trust&rsquo;s Silver Screen.</strong></p><p><strong>Date: Tuesday 22 December 2026</strong></p><p>Talk : 11:30am</p><p>Film: 1:30pm</p><p>Ticket: &pound;5 for talk or screening. &pound;8 for both talk and screening. (Cash payment at the doors)</p><p></p>",
-   "tags": [
-    "Film",
-    "Talks"
-   ],
-   "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6143659/conversions/I8R5SKksZPP9QcD9-thumb.jpg"
-   },
-   "venue": {
-    "id": 13134,
-    "name": "Riverhouse Barn",
-    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
-    "postcode": "KT12 2PF",
-    "latitude": "51.39014400",
-    "longitude": "-0.42155900"
-   },
-   "status": "Published",
-   "is_on_sale": true,
-   "is_out_of_stock": false,
-   "is_cancelled": false,
-   "schedule_id": null,
-   "schedule_name": null,
-   "booking_url": "https://www.riverhousebarn.co.uk/events/180474",
-   "price_min": 8.0,
-   "price_max": 8.0,
-   "is_free": false,
-   "tickets": [
-    {
-     "name": "Talk and Film Combo",
-     "price": 8.0
-    }
-   ],
-   "image": "https://assets.nuwebgroup.com/public/media/production/6143659/conversions/I8R5SKksZPP9QcD9-thumb.jpg",
-   "description_text": "Sherriff Talk - The Christmas Schedule: A Celebration of Great British Festive TV\nFrom time-travelling adventures to classic comic duos, Royal speeches to soap opera divorces and a Peckham Batman and Robin to chilling ghost stories, Christmas TV was a time for all the family to gather and enjoy some of the best entertainment British TV had to offer. This Talk celebrates the golden age of Festive viewing.\nSilver Screen - Mary Poppins: PG ‧ 1964 ‧ Family/Musical ‧ 2h 19m\nSome films are so associated with Christmas that they are as much part of the Festive season as turkey, tinsel and mince-pies...even if they have nothing to do with snow, presents or Santa Claus! Some come and join Julie Andrews, the most famous Nanny in cinema, as we celebrate Christmas by feeding birds, flying kites and taking our medicine with a spoonful of sugar.\nThis film launches a series of Julie Andrews films that will be screened in 2027 as part of The R C Sherriff Trust’s Silver Screen.\nDate: Tuesday 22 December 2026\nTalk : 11:30am\nFilm: 1:30pm\nTicket: £5 for talk or screening. £8 for both talk and screening. (Cash payment at the doors)"
-  },
   {
    "id": 186000,
    "name": "Introduction to Jewellery Making (Monday or Friday)",
@@ -473,7 +131,7 @@
    "start_date": "Wednesday January 6, 2027",
    "start_time": "10:00 AM",
    "timezone": "Europe/London",
-   "description": "<p>A photographic journey of 14 years through the streets of Mumbai by <strong>Constantine</strong></p><p>'For more than a decade, I have roamed many Indian streets and markets. Unlike my fellow westerners, I fell in love with everything but the Taj, yoga retreats, or majestic Rajasthan. I left beautiful India to the tourists without imagination, for I find the beauty of India in the everydayness of city life. In its contradictions, I find the harsh realities of daily toil, the kindness, the cruelty, the endeavour, and the willingness to embrace tomorrow's unknowns, as a motive for overcoming today's struggles. Nothing stops me from venturing into the orchestrated chaos of India's city streets because that that is where life Is. So this is what I try to capture... We are like that only!&rsquo;</p><p>For some, photography is a hobby. For others a profession. Some love the tech, some enjoy the outdoors. Others record stuff, like babies being born, and people getting married. Some document crime scenes and dissect the pixel to discover who did what to whom. Some do surveys... too many if you ask me.</p><p>Some use it as a form of expression with artistic endeavours, I shoot people.</p><p>It feeds my Curiosity, and my Passion to see the world around me in a frame.</p><p>Taking every day and giving it importance. It brings me a sense of Intimacy through the immersion into the lives of people and it is a vehicle of discovery and understanding without words.</p><p><em>A street photograph is a conversation with a friend.</em></p><p>Open daily 10am-4pm</p><p>Free admission</p>",
+   "description": "<p><strong>*****You are warmly invited to join the artist for drinks on FRIDAY 8 JANUARY 7 - 9PM*****</strong></p><p>A photographic journey of 14 years through the streets of Mumbai by <strong>Constantine</strong></p><p>'For more than a decade, I have roamed many Indian streets and markets. Unlike my fellow westerners, I fell in love with everything but the Taj, yoga retreats, or majestic Rajasthan. I left beautiful India to the tourists without imagination, for I find the beauty of India in the everydayness of city life. In its contradictions, I find the harsh realities of daily toil, the kindness, the cruelty, the endeavour, and the willingness to embrace tomorrow's unknowns, as a motive for overcoming today's struggles. Nothing stops me from venturing into the orchestrated chaos of India's city streets because that that is where life Is. So this is what I try to capture... We are like that only!&rsquo;</p><p>For some, photography is a hobby. For others a profession. Some love the tech, some enjoy the outdoors. Others record stuff, like babies being born, and people getting married. Some document crime scenes and dissect the pixel to discover who did what to whom. Some do surveys... too many if you ask me.</p><p>Some use it as a form of expression with artistic endeavours, I shoot people.</p><p>It feeds my Curiosity, and my Passion to see the world around me in a frame.</p><p>Taking every day and giving it importance. It brings me a sense of Intimacy through the immersion into the lives of people and it is a vehicle of discovery and understanding without words.</p><p><em>A street photograph is a conversation with a friend.</em></p><p>Open daily 10am-4pm</p><p>Free admission</p><p></p>",
    "tags": [
     "Gallery"
    ],
@@ -500,7 +158,7 @@
    "is_free": false,
    "tickets": null,
    "image": "https://assets.nuwebgroup.com/public/media/production/6142817/conversions/8MdIWGcMZbzVgB6H-thumb.jpg",
-   "description_text": "A photographic journey of 14 years through the streets of Mumbai by Constantine\n'For more than a decade, I have roamed many Indian streets and markets. Unlike my fellow westerners, I fell in love with everything but the Taj, yoga retreats, or majestic Rajasthan. I left beautiful India to the tourists without imagination, for I find the beauty of India in the everydayness of city life. In its contradictions, I find the harsh realities of daily toil, the kindness, the cruelty, the endeavour, and the willingness to embrace tomorrow's unknowns, as a motive for overcoming today's struggles. Nothing stops me from venturing into the orchestrated chaos of India's city streets because that that is where life Is. So this is what I try to capture... We are like that only!’\nFor some, photography is a hobby. For others a profession. Some love the tech, some enjoy the outdoors. Others record stuff, like babies being born, and people getting married. Some document crime scenes and dissect the pixel to discover who did what to whom. Some do surveys... too many if you ask me.\nSome use it as a form of expression with artistic endeavours, I shoot people.\nIt feeds my Curiosity, and my Passion to see the world around me in a frame.\nTaking every day and giving it importance. It brings me a sense of Intimacy through the immersion into the lives of people and it is a vehicle of discovery and understanding without words.\nA street photograph is a conversation with a friend.\nOpen daily 10am-4pm\nFree admission"
+   "description_text": "*****You are warmly invited to join the artist for drinks on FRIDAY 8 JANUARY 7 - 9PM*****\nA photographic journey of 14 years through the streets of Mumbai by Constantine\n'For more than a decade, I have roamed many Indian streets and markets. Unlike my fellow westerners, I fell in love with everything but the Taj, yoga retreats, or majestic Rajasthan. I left beautiful India to the tourists without imagination, for I find the beauty of India in the everydayness of city life. In its contradictions, I find the harsh realities of daily toil, the kindness, the cruelty, the endeavour, and the willingness to embrace tomorrow's unknowns, as a motive for overcoming today's struggles. Nothing stops me from venturing into the orchestrated chaos of India's city streets because that that is where life Is. So this is what I try to capture... We are like that only!’\nFor some, photography is a hobby. For others a profession. Some love the tech, some enjoy the outdoors. Others record stuff, like babies being born, and people getting married. Some document crime scenes and dissect the pixel to discover who did what to whom. Some do surveys... too many if you ask me.\nSome use it as a form of expression with artistic endeavours, I shoot people.\nIt feeds my Curiosity, and my Passion to see the world around me in a frame.\nTaking every day and giving it importance. It brings me a sense of Intimacy through the immersion into the lives of people and it is a vehicle of discovery and understanding without words.\nA street photograph is a conversation with a friend.\nOpen daily 10am-4pm\nFree admission"
   },
   {
    "id": 190092,
@@ -1209,11 +867,11 @@
    "name": "STEPPING OFF – From Beethoven to the Unexpected!",
    "url": "https://www.riverhousebarn.co.uk/events/185337",
    "start_datetime": "2027-01-16 19:00:00",
-   "end_datetime": "2027-01-16 21:00:00",
+   "end_datetime": "2027-01-16 21:30:00",
    "start_date": "Saturday January 16, 2027",
    "start_time": "7:00 PM",
    "timezone": "Europe/London",
-   "description": "<p>Following his successful charity concerts&nbsp;<em>Stepping Out</em>&nbsp;and&nbsp;<em>Stepping Up</em>&nbsp;at the Riverhouse Barn,&nbsp;<strong>Andy Mais</strong>&nbsp;is now&nbsp;<strong><em>Stepping Off</em></strong>&nbsp;&ndash; inviting you to share an evening of classical and contemporary piano playing and songs.</p><p>To start 2027, join Andy for a relaxed, informal and entertaining evening of classical and contemporary piano music, songs and perhaps a few surprises along the way. Who knows, it might even rekindle your own enthusiasm for making music!</p><p>The programme will include classical favourites by Beethoven and Rachmaninov, alongside a wide range of contemporary music, from Ed Sheeran to Tim Minchin. There will also be some jazz, improvisation and original compositions, reflecting Andy's growing enthusiasm for exploring new musical territory.</p><p>Andy is a classically trained amateur pianist who is venturing into improvisation, jazz and singing. He played in several bands at university and moved to London in his twenties working as an engineer in the Construction industry.&nbsp; During this time he hosted several small charity concerts and really enjoyed bringing new performers together. Now several decades later and a dad to 3 young adults, his passion is to encourage adults to take up the piano, expand his classical repertoire and sing and play more in public sometimes well outside his comfort zone.&nbsp; He can sometimes be seen playing on public pianos in train stations and airports on his way to different cities and countries with his work.</p><p>Andy is delighted that all proceeds from the evening will support two charities close to his heart&nbsp;<a href=\"https://andysmanclub.co.uk/\" rel=\"noopener noreferrer nofollow\" class=\"a\"><u>ANDYSMANCLUB &ndash; It's Okay To Talk</u></a>&nbsp;and&nbsp;<a href=\"https://ambertrust.org/\" rel=\"noopener noreferrer nofollow\" class=\"a\"><u>The Amber Trust</u></a>.<strong>&nbsp;</strong></p><p><strong>Can't join us in person? </strong>If you are not able to join in person, we will be hosting the concert on LiveStream again so please purchase one of these tickets and enjoy the evening from the comfort of your home.</p><p><strong><em>Please Note: If you purchase a LiveStream ticket, you will be sent a link to the event, hosted on the Riverhouse YouTube channel, in the week prior to the concert.</em></strong></p><p></p>",
+   "description": "<p>Following his successful charity concerts&nbsp;<em>Stepping Out</em>&nbsp;and&nbsp;<em>Stepping Up</em>&nbsp;at the Riverhouse Barn,&nbsp;<strong>Andy Mais</strong>&nbsp;is now&nbsp;<strong><em>Stepping Off</em></strong>&nbsp;&ndash; inviting you to share an evening of classical and contemporary piano playing and songs.</p><p>To start 2027, join Andy for a relaxed, informal and entertaining evening of classical and contemporary piano music, songs and perhaps a few surprises along the way. Who knows, it might even rekindle your own enthusiasm for making music!</p><p>The programme will include classical favourites by Beethoven and Rachmaninov, alongside a wide range of contemporary music, from Ed Sheeran to Tim Minchin. There will also be some jazz, improvisation and original compositions, reflecting Andy's growing enthusiasm for exploring new musical territory.</p><p>Andy is a classically trained amateur pianist who is venturing into improvisation, jazz and singing. He played in several bands at university and moved to London in his twenties working as an engineer in the Construction industry.&nbsp; During this time he hosted several small charity concerts and really enjoyed bringing new performers together. Now several decades later and a dad to 3 young adults, his passion is to encourage adults to take up the piano, expand his classical repertoire and sing and play more in public sometimes well outside his comfort zone.&nbsp; He can sometimes be seen playing on public pianos in train stations and airports on his way to different cities and countries with his work.</p><p>Andy is delighted that all proceeds from the evening will support two charities close to his heart&nbsp;<a href=\"https://andysmanclub.co.uk/\" rel=\"noopener noreferrer nofollow\" class=\"a\"><u>ANDYSMANCLUB &ndash; It's Okay To Talk</u></a>&nbsp;and&nbsp;<a href=\"https://ambertrust.org/\" rel=\"noopener noreferrer nofollow\" class=\"a\"><u>The Amber Trust</u></a>.<strong>&nbsp;</strong></p><p></p><p><strong>Can't join us in person? </strong>If you are not able to join in person, we will be hosting the concert on LiveStream again so please purchase one of these tickets and enjoy the evening from the comfort of your home.</p><p>If you would like to make an additional donation, or support the charities even if you cannot attend, please visit Andy's JustGiving pages set up for the concert: <br><a href=\"https://www.justgiving.com/page/andy-mais-5\" rel=\"noopener noreferrer nofollow\" class=\"a\"><strong><u>Donate to ANDYSMANCLUB via Andy's JustGiving page</u></strong></a><strong><u><br></u></strong><a href=\"https://www.justgiving.com/page/andy-mais-4\" rel=\"noopener noreferrer nofollow\" class=\"a\"><strong><u>Donate to The Amber Trust via Andy's JustGiving page</u></strong></a><strong><u><br></u></strong>We hope you'll join us for an evening of shared musical enjoyment, exploration and a little creative risk-taking!</p><p><strong><em>Please Note: If you purchase a LiveStream ticket, you will be sent a link to the event, hosted on the Riverhouse YouTube channel, in the week prior to the concert.</em></strong></p><p></p>",
    "tags": [
     "Classical",
     "Music",
@@ -1255,7 +913,7 @@
     }
    ],
    "image": "https://assets.nuwebgroup.com/public/media/production/6626294/conversions/dtfm7XBHyPZZYuhf-thumb.jpg",
-   "description_text": "Following his successful charity concerts Stepping Out and Stepping Up at the Riverhouse Barn, Andy Mais is now Stepping Off – inviting you to share an evening of classical and contemporary piano playing and songs.\nTo start 2027, join Andy for a relaxed, informal and entertaining evening of classical and contemporary piano music, songs and perhaps a few surprises along the way. Who knows, it might even rekindle your own enthusiasm for making music!\nThe programme will include classical favourites by Beethoven and Rachmaninov, alongside a wide range of contemporary music, from Ed Sheeran to Tim Minchin. There will also be some jazz, improvisation and original compositions, reflecting Andy's growing enthusiasm for exploring new musical territory.\nAndy is a classically trained amateur pianist who is venturing into improvisation, jazz and singing. He played in several bands at university and moved to London in his twenties working as an engineer in the Construction industry. During this time he hosted several small charity concerts and really enjoyed bringing new performers together. Now several decades later and a dad to 3 young adults, his passion is to encourage adults to take up the piano, expand his classical repertoire and sing and play more in public sometimes well outside his comfort zone. He can sometimes be seen playing on public pianos in train stations and airports on his way to different cities and countries with his work.\nAndy is delighted that all proceeds from the evening will support two charities close to his heart ANDYSMANCLUB – It's Okay To Talk and The Amber Trust .\nCan't join us in person? If you are not able to join in person, we will be hosting the concert on LiveStream again so please purchase one of these tickets and enjoy the evening from the comfort of your home.\nPlease Note: If you purchase a LiveStream ticket, you will be sent a link to the event, hosted on the Riverhouse YouTube channel, in the week prior to the concert."
+   "description_text": "Following his successful charity concerts Stepping Out and Stepping Up at the Riverhouse Barn, Andy Mais is now Stepping Off – inviting you to share an evening of classical and contemporary piano playing and songs.\nTo start 2027, join Andy for a relaxed, informal and entertaining evening of classical and contemporary piano music, songs and perhaps a few surprises along the way. Who knows, it might even rekindle your own enthusiasm for making music!\nThe programme will include classical favourites by Beethoven and Rachmaninov, alongside a wide range of contemporary music, from Ed Sheeran to Tim Minchin. There will also be some jazz, improvisation and original compositions, reflecting Andy's growing enthusiasm for exploring new musical territory.\nAndy is a classically trained amateur pianist who is venturing into improvisation, jazz and singing. He played in several bands at university and moved to London in his twenties working as an engineer in the Construction industry. During this time he hosted several small charity concerts and really enjoyed bringing new performers together. Now several decades later and a dad to 3 young adults, his passion is to encourage adults to take up the piano, expand his classical repertoire and sing and play more in public sometimes well outside his comfort zone. He can sometimes be seen playing on public pianos in train stations and airports on his way to different cities and countries with his work.\nAndy is delighted that all proceeds from the evening will support two charities close to his heart ANDYSMANCLUB – It's Okay To Talk and The Amber Trust .\nCan't join us in person? If you are not able to join in person, we will be hosting the concert on LiveStream again so please purchase one of these tickets and enjoy the evening from the comfort of your home.\nIf you would like to make an additional donation, or support the charities even if you cannot attend, please visit Andy's JustGiving pages set up for the concert:\nDonate to ANDYSMANCLUB via Andy's JustGiving page\nDonate to The Amber Trust via Andy's JustGiving page\nWe hope you'll join us for an evening of shared musical enjoyment, exploration and a little creative risk-taking!\nPlease Note: If you purchase a LiveStream ticket, you will be sent a link to the event, hosted on the Riverhouse YouTube channel, in the week prior to the concert."
   },
   {
    "id": 178611,
@@ -1295,6 +953,45 @@
    "tickets": null,
    "image": "https://assets.nuwebgroup.com/public/media/production/5954592/conversions/UvqArrjbP90L4aPp-thumb.jpg",
    "description_text": "Every Monday 6.30pm - 8.30pm\nProfessional models posing each week supported by internationally trained artist Stephen Jones Life Drawing (jonesstephenart.com)\nPlease book ahead by calling Stephen on 07565 908092 | £25 each class or discounts for multiple bookings | Walk-ins subject to space\nSupport, instruction and critique offered.\nYOU WILL NEED\n1. Paper A1 size max.\n2. Drawing board\n3. Charcoal/chalk or any type of pencil or pen\n4. Putty eraser or preferred. (No paint or liquid ink please)\n5. Bring an easel (recommended)\nOpen to all levels"
+  },
+  {
+   "id": 184790,
+   "name": "Riverhouse Barn Choir  (MD: Johnny Kilhams)",
+   "url": "https://www.riverhousebarn.co.uk/events/184790",
+   "start_datetime": "2027-01-19 10:00:00",
+   "end_datetime": "2027-01-19 11:00:00",
+   "start_date": "Tuesday January 19, 2027",
+   "start_time": "10:00 AM",
+   "timezone": "Europe/London",
+   "description": "<p>--------------------------------------------------</p><p>Spring 2027!</p><p>The choir will resume on Tuesday 12 January 2027.</p><p>The 10 rehearsal dates are:</p><p>Jan 12, <em>19*,</em> 26<br>Feb 2, 9, <em>23*</em> ,<br>Mar 2, 9, <em>16*</em> , &amp; 23</p><p>10 am to 11:30 am</p><p><strong>Shorter session on 19 Jan, 23 Feb and 16 March</strong>: 10 am to 11:00am</p><p>To find out more about the&nbsp;choir, email&nbsp;Music Director Johnny Kilhams at&nbsp;<a href=\"mailto:jonathan.kilhams@gmail.com\" target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"a\"><em><u>jonathan.kilhams@gmail.com</u></em></a></p>",
+   "tags": [
+    "Classes",
+    "Music"
+   ],
+   "images": {
+    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6570222/conversions/HqeYoUt9hD82EOOP-thumb.jpg"
+   },
+   "venue": {
+    "id": 13134,
+    "name": "Riverhouse Barn",
+    "address_full": "Riverhouse Barn, Manor Road, Surrey, KT12 2PF",
+    "postcode": "KT12 2PF",
+    "latitude": "51.39014400",
+    "longitude": "-0.42155900"
+   },
+   "status": "Published",
+   "is_on_sale": true,
+   "is_out_of_stock": false,
+   "is_cancelled": false,
+   "schedule_id": 9492,
+   "schedule_name": "Riverhouse Barn Choir - Autumn Term 2026 (MD: Johnny Kilhams)",
+   "booking_url": "https://www.riverhousebarn.co.uk/events/184790",
+   "price_min": null,
+   "price_max": null,
+   "is_free": false,
+   "tickets": null,
+   "image": "https://assets.nuwebgroup.com/public/media/production/6570222/conversions/HqeYoUt9hD82EOOP-thumb.jpg",
+   "description_text": "--------------------------------------------------\nSpring 2027!\nThe choir will resume on Tuesday 12 January 2027.\nThe 10 rehearsal dates are:\nJan 12, 19*, 26\nFeb 2, 9, 23* ,\nMar 2, 9, 16* , & 23\n10 am to 11:30 am\nShorter session on 19 Jan, 23 Feb and 16 March : 10 am to 11:00am\nTo find out more about the choir, email Music Director Johnny Kilhams at jonathan.kilhams@gmail.com"
   },
   {
    "id": 184774,
@@ -3102,7 +2799,7 @@
     "Music"
    ],
    "images": {
-    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6263884/conversions/WlCXYDBS0wdNMYAC-thumb.jpg"
+    "card_thumbnail": "https://assets.nuwebgroup.com/public/media/production/6919483/conversions/JIRn8DFWTP0vRKVX-thumb.jpg"
    },
    "venue": {
     "id": 13134,
@@ -3136,7 +2833,7 @@
      "price": 18.0
     }
    ],
-   "image": "https://assets.nuwebgroup.com/public/media/production/6263884/conversions/WlCXYDBS0wdNMYAC-thumb.jpg",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6919483/conversions/JIRn8DFWTP0vRKVX-thumb.jpg",
    "description_text": "EMILY SAUNDERS - INTERNATIONAL JAZZ DAY\n★★★★ The Guardian,\n★★★★ The Evening Standard,\n★★★★ The Independent,\n★★★★ The Arts Desk,\n★★★★ Jazzwise\nDubbed “UK’s queen of jazz-fusion”, critically acclaimed vocalist, songwriter, and producer Emily Saunders’ returns to Riverhouse Barn, taking the stage by storm with her stellar band, presenting her most powerful work to date for International Jazz Day 2027.\n“Absolutely Brilliant” BBC Radio 2\nExpect Emily’s jaw-dropping vocals of exceptional artistry, irresistible grooves and bold music production, as she launches her year of new songs with her sparkling new single “Can I Land With You”. Emily keeps you hooked from the first track - every note is a reminder to reach for the sunshine. Her music serves as an uplifting, resilient, and unmissably magnetic soundtrack to life.\nEmily’s rich, alluring voice wraps around melodies with effortless grace and virtuosity, set against beautiful immersive animated visuals. Jazz-fusion, soul, and pop with Brazilian grooves and broken beats. Emily is the composer, arranger, and producer of all her music, creating a cinematic and globally resonant signature sound.\nEmily’s music has hit the Top 10 on international Amazon and iTunes charts (UK, USA, Germany, France, Indonesia), with widespread global radio play on BBC Radio 1/2/3/4/6, Jazz FM, and national stations across the US, Japan, Australia, Europe, South America, South Korea, UAE, South Africa, and more.\nShow run time: 2 x 45 mins - with 30min interval.\nReviews:\n“Fascinating artist on stage.” – Jazz FM\n“Truly a UK sound. A future classic.” – Jazz FM\n★★★★ “Saunders is the real deal” – The Guardian\n★★★★ “Next big thing.” – The Evening Standard\n★★★★ “Utterly original.” – Jazzwise\n★★★★ “Highly impressive.\n“Intoxicating” – The Arts Desk\n“She’s the Queen of Jazz Fusion, a real powerhouse!” – Simon Phillips, Jazz FM\n“A stunning tour de force.” – Record Collector\n“Emily Saunders stands out as a beacon of musical breadth, quality and intensity.” – Jazz Journal Magazine\n“She really is absolutely brilliant.” – John Osborne, Jazz FM"
   },
   {

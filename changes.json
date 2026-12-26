@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-15T03:35:18+00:00",
+ "generated_at": "2026-12-26T03:34:00+00:00",
  "compared_with": "previous events-latest.json",
  "complete": true,
  "new": [
   {
-   "id": 190092,
-   "name": "Enamelling Beginners and Improvers Workshops",
-   "start_datetime": "2027-01-07 13:00:00",
-   "change": "new"
-  },
-  {
-   "id": 190093,
-   "name": "Woodcarvers Autumn term -  in the Toshiba Studio",
-   "start_datetime": "2027-01-09 10:00:00",
-   "change": "new"
-  },
-  {
-   "id": 190098,
-   "name": "The Colourists",
-   "start_datetime": "2027-03-03 10:00:00",
+   "id": 184790,
+   "name": "Riverhouse Barn Choir  (MD: Johnny Kilhams)",
+   "start_datetime": "2027-01-19 10:00:00",
    "change": "new"
   }
  ],
- "changed": [],
+ "changed": [
+  {
+   "id": 185337,
+   "name": "STEPPING OFF – From Beethoven to the Unexpected!",
+   "start_datetime": "2027-01-16 19:00:00",
+   "changes": {
+    "end_datetime": {
+     "from": "2027-01-16 21:00:00",
+     "to": "2027-01-16 21:30:00"
+    }
+   }
+  }
+ ],
  "removed": []
 }
