@@ -1,27 +1,8 @@
 {
- "generated_at": "2026-12-26T03:34:00+00:00",
+ "generated_at": "2026-12-27T03:38:32+00:00",
  "compared_with": "previous events-latest.json",
  "complete": true,
- "new": [
-  {
-   "id": 184790,
-   "name": "Riverhouse Barn Choir  (MD: Johnny Kilhams)",
-   "start_datetime": "2027-01-19 10:00:00",
-   "change": "new"
-  }
- ],
- "changed": [
-  {
-   "id": 185337,
-   "name": "STEPPING OFF – From Beethoven to the Unexpected!",
-   "start_datetime": "2027-01-16 19:00:00",
-   "changes": {
-    "end_datetime": {
-     "from": "2027-01-16 21:00:00",
-     "to": "2027-01-16 21:30:00"
-    }
-   }
-  }
- ],
+ "new": [],
+ "changed": [],
  "removed": []
 }
